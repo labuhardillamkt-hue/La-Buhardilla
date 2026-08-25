@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Auditoría 360º &amp; Propuesta Estratégica — Malacitana Gourmet</title>
+<title>Auditoría 360º — Malacitana Gourmet</title>
 <style>
 /* ============ FUENTES DE MARCA ============ */
 @font-face{font-family:'Anton';src:url('assets/fonts/Anton-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:block;}
@@ -24,30 +24,29 @@ html,body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-wei
 .page{position:relative;width:210mm;min-height:297mm;padding:16mm 15mm 18mm;page-break-after:always;overflow:hidden;background:var(--bg);}
 .page:last-child{page-break-after:auto;}
 
-/* ============ TIPOS ============ */
 h1,h2,h3,h4{line-height:1.08;letter-spacing:-.01em;}
 .display{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.005em;}
 .serif-it{font-family:var(--serif);font-style:italic;font-weight:500;}
 .eyebrow{font-family:var(--sans);font-weight:700;text-transform:uppercase;letter-spacing:.22em;font-size:8px;color:var(--red);}
 .kicker{font-family:var(--sans);font-weight:600;text-transform:uppercase;letter-spacing:.18em;font-size:8.5px;color:var(--muted);}
 
-/* ============ LOGO ============ */
+/* LOGO */
 .logo{display:inline-flex;flex-direction:column;align-items:center;line-height:1;}
 .logo .mark{font-family:'Montserrat',var(--sans);font-weight:700;letter-spacing:.10em;font-size:15px;color:var(--ink);white-space:nowrap;}
 .logo .sub{font-family:'Montserrat',var(--sans);font-weight:500;letter-spacing:.32em;font-size:5.2px;color:var(--ink);margin-top:5px;width:100%;text-align:center;}
 .logo.on-red .mark,.logo.on-red .sub{color:#fff;}
 .logo.red .mark,.logo.red .sub{color:var(--red);}
 .logo.sm .mark{font-size:11px;}
-.logo.sm .sub{font-size:4.1px;letter-spacing:.36em;}
+.logo.sm .sub{font-size:4px;letter-spacing:.28em;}
 .glyphs{font-family:var(--sans);font-weight:800;font-size:15px;letter-spacing:.12em;color:#fff;opacity:.92;}
 
-/* ============ PORTADA ============ */
+/* PORTADA */
 .cover{background:var(--red);color:#fff;padding:18mm 16mm;display:flex;flex-direction:column;min-height:297mm;}
 .cover-top{display:flex;justify-content:space-between;align-items:flex-start;}
 .cover-mid{margin-top:auto;margin-bottom:auto;padding:12mm 0;}
-.cover h1{font-family:var(--display);font-size:70px;line-height:.92;letter-spacing:.002em;text-transform:uppercase;}
-.cover .subt{font-family:var(--serif);font-style:italic;font-weight:500;font-size:44px;line-height:1;margin-top:6px;color:#fff;}
-.cover .lead{margin-top:18px;font-size:11.5px;font-weight:400;max-width:122mm;color:#ffdede;line-height:1.55;}
+.cover h1{font-family:var(--display);font-size:74px;line-height:.92;letter-spacing:.002em;text-transform:uppercase;}
+.cover .subt{font-family:var(--serif);font-style:italic;font-weight:500;font-size:46px;line-height:1;margin-top:6px;color:#fff;}
+.cover .lead{margin-top:18px;font-size:11.5px;font-weight:400;max-width:124mm;color:#ffdede;line-height:1.55;}
 .cover .urlpill{display:inline-block;margin-top:16px;border:1.4px solid rgba(255,255,255,.55);border-radius:40px;padding:7px 16px;font-weight:600;letter-spacing:.03em;font-size:11px;}
 .cover-bot{display:flex;justify-content:space-between;align-items:flex-end;border-top:1px solid rgba(255,255,255,.35);padding-top:12px;font-size:9px;letter-spacing:.04em;}
 .cover-bot .r{text-align:right;}.cover-bot b{font-weight:700;}
@@ -55,18 +54,18 @@ h1,h2,h3,h4{line-height:1.08;letter-spacing:-.01em;}
 .cover .meta-cols div span{display:block;font-size:8px;letter-spacing:.2em;text-transform:uppercase;color:#ffbcbc;font-weight:700;margin-bottom:3px;}
 .cover .meta-cols div b{font-size:12px;font-weight:600;}
 
-/* ============ CABECERA ============ */
-.phead{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--red);padding-bottom:8px;margin-bottom:15px;}
+/* CABECERA */
+.phead{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid var(--red);padding-bottom:8px;margin-bottom:14px;}
 .phead .sec{display:flex;align-items:baseline;gap:9px;}
 .phead .num{font-family:var(--display);font-size:22px;color:var(--red);line-height:1;}
 .phead .ttl{font-family:var(--sans);font-weight:800;font-size:15px;letter-spacing:-.01em;color:var(--ink);}
 .pfoot{position:absolute;left:15mm;right:15mm;bottom:9mm;display:flex;justify-content:space-between;align-items:center;font-size:7.4px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line);padding-top:6px;}
 .pfoot .pg{font-weight:700;color:var(--red);}
 
-/* ============ BLOQUES ============ */
-h2.block{font-family:var(--sans);font-weight:800;font-size:12.5px;color:var(--ink);margin:14px 0 7px;letter-spacing:-.01em;}
+/* BLOQUES */
+h2.block{font-family:var(--sans);font-weight:800;font-size:12.5px;color:var(--ink);margin:13px 0 6px;letter-spacing:-.01em;}
 h2.block::before{content:"";display:inline-block;width:9px;height:9px;background:var(--red);margin-right:7px;}
-h3.sub{font-family:var(--sans);font-weight:700;font-size:10.5px;color:var(--red-dark);margin:11px 0 5px;}
+h3.sub{font-family:var(--sans);font-weight:700;font-size:10.5px;color:var(--red-dark);margin:10px 0 4px;}
 p{margin-bottom:6px;color:var(--ink-soft);}
 p.lead{font-size:11px;color:var(--ink);}
 strong{font-weight:700;color:var(--ink);}
@@ -77,7 +76,7 @@ ol{counter-reset:oli;}
 ol li{padding-left:20px;}
 ol li::before{content:counter(oli);counter-increment:oli;background:none;color:var(--red);font-weight:800;font-size:9px;top:1px;left:0;width:auto;height:auto;font-family:var(--sans);}
 
-/* ============ TARJETAS ============ */
+/* TARJETAS */
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;}
 .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;}
@@ -91,21 +90,7 @@ ol li::before{content:counter(oli);counter-increment:oli;background:none;color:v
 .card .cap{font-size:8.5px;color:var(--muted);}
 .card.redcard .cap{color:#ffd9d9;}
 
-/* ============ SCORE ============ */
-.scorewrap{display:flex;gap:16px;align-items:center;border:1px solid var(--red-line);background:var(--red-soft);border-radius:10px;padding:14px 16px;}
-.scoredisc{flex:none;width:92px;height:92px;border-radius:50%;background:conic-gradient(var(--red) 0 169deg,#e9d3d3 169deg 360deg);display:flex;align-items:center;justify-content:center;position:relative;}
-.scoredisc::after{content:"";position:absolute;inset:9px;background:#fff;border-radius:50%;}
-.scoredisc .v{position:relative;z-index:1;font-family:var(--display);font-size:29px;color:var(--red);line-height:.8;}
-.scoredisc .v small{font-size:11px;color:var(--muted);}
-.scoretext b{font-family:var(--sans);font-weight:800;font-size:14px;color:var(--ink);}
-.bars{display:flex;flex-direction:column;gap:6px;margin-top:4px;}
-.bar{display:grid;grid-template-columns:120px 1fr 30px;align-items:center;gap:9px;}
-.bar .bl{font-size:9px;font-weight:600;color:var(--ink);}
-.bar .bt{height:9px;background:#eee;border-radius:5px;overflow:hidden;}
-.bar .bf{height:100%;background:var(--red);border-radius:5px;}
-.bar .bv{font-family:var(--sans);font-weight:800;font-size:9.5px;color:var(--red);text-align:right;}
-
-/* ============ BADGES ============ */
+/* BADGES */
 .badge{display:inline-block;font-size:7px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:2px 7px;border-radius:20px;vertical-align:middle;}
 .b-crit{background:var(--red);color:#fff;}
 .b-alto{background:#f4d3d3;color:var(--red-dark);}
@@ -113,7 +98,12 @@ ol li::before{content:counter(oli);counter-increment:oli;background:none;color:v
 .b-bajo{background:#e7eee7;color:#3f6b3f;}
 .b-ok{background:#e2efe2;color:#2f6d2f;}
 
-/* ============ TABLA ============ */
+/* SEMÁFORO */
+.sem{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle;flex:none;}
+.sem.r{background:#c0392b;}.sem.o{background:#e0902b;}.sem.g{background:#3f8f4f;}
+.sem.og{background:linear-gradient(90deg,#3f8f4f 0 50%,#e0902b 50% 100%);}
+
+/* TABLA */
 table{width:100%;border-collapse:collapse;margin:7px 0 9px;font-size:8.8px;}
 th{background:var(--red);color:#fff;text-align:left;font-weight:700;padding:6px 8px;letter-spacing:.02em;font-size:8px;text-transform:uppercase;}
 td{padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;color:var(--ink-soft);}
@@ -121,26 +111,34 @@ tr:nth-child(even) td{background:var(--paper);}
 td b{color:var(--ink);}
 .tstat{font-weight:800;white-space:nowrap;}
 
-/* ============ FINDING ============ */
+/* FINDING */
 .finding{border:1px solid var(--line);border-left:3px solid var(--red);border-radius:0 7px 7px 0;padding:8px 12px;margin-bottom:7px;background:#fff;}
 .finding .fh{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:3px;}
 .finding .ft{font-weight:800;font-size:10px;color:var(--ink);}
 .finding .fx{font-size:9px;color:var(--ink-soft);}
-.finding .fx b{color:var(--red-dark);}
 
-/* ============ CALLOUT ============ */
+/* CALLOUT */
 .callout{background:var(--red);color:#fff;border-radius:9px;padding:12px 15px;margin:9px 0;}
 .callout *{color:#fff;}
 .callout .ttl{font-family:var(--sans);font-weight:800;font-size:11px;letter-spacing:.02em;margin-bottom:4px;text-transform:uppercase;}
 .callout.ghost{background:var(--red-soft);border:1px solid var(--red-line);}
 .callout.ghost *{color:var(--ink-soft);}
 .callout.ghost .ttl{color:var(--red-dark);}
+/* EN PALABRAS SENCILLAS */
+.plain{background:#f4f6f4;border:1px solid #dfe6df;border-left:3px solid #3f8f4f;border-radius:0 7px 7px 0;padding:8px 12px;margin:7px 0;}
+.plain .ttl{font-weight:800;font-size:8.5px;letter-spacing:.06em;text-transform:uppercase;color:#2f6d2f;margin-bottom:2px;}
+.plain p{margin:0;font-size:9px;color:var(--ink-soft);}
 
-/* ============ ÍNDICE ============ */
-.toc{margin-top:6px;}
-.toc-row{display:flex;align-items:baseline;gap:10px;padding:6.5px 0;border-bottom:1px solid var(--line);}
-.toc-row .tn{font-family:var(--display);font-size:16px;color:var(--red);width:28px;}
-.toc-row .tt{font-weight:700;font-size:10.5px;color:var(--ink);flex:1;}
+/* GEM */
+.gem{border:1.6px solid var(--red);background:var(--red-soft);border-radius:11px;padding:13px 16px;display:flex;gap:16px;align-items:center;}
+.gem .stars{font-family:var(--display);color:var(--red);font-size:40px;line-height:.9;text-align:center;}
+.gem .stars small{display:block;font-family:var(--sans);font-weight:700;font-size:8px;letter-spacing:.1em;color:var(--red-dark);text-transform:uppercase;}
+
+/* ÍNDICE */
+.toc{margin-top:5px;}
+.toc-row{display:flex;align-items:baseline;gap:10px;padding:5.6px 0;border-bottom:1px solid var(--line);}
+.toc-row .tn{font-family:var(--display);font-size:15px;color:var(--red);width:26px;}
+.toc-row .tt{font-weight:700;font-size:10px;color:var(--ink);flex:1;}
 .toc-row .td{font-size:8px;color:var(--muted);}
 .toc-row .tp{font-weight:800;color:var(--red);font-size:10px;}
 
@@ -151,6 +149,11 @@ td b{color:var(--ink);}
 .cross{color:var(--red);font-weight:800;}
 .warn{color:#9a5a12;font-weight:800;}
 
+/* ÁRBOL ARQUITECTURA */
+.tree{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--red);border-radius:0 8px 8px 0;padding:12px 15px;font-family:'Archivo',monospace;font-size:9.2px;line-height:1.75;color:var(--ink-soft);white-space:pre;overflow-x:auto;}
+.tree b{color:var(--red-dark);font-weight:700;}
+.tree .new{color:var(--red);font-weight:700;}
+
 /* pilares */
 .pillar{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:#fff;margin-bottom:8px;position:relative;}
 .pillar .pn{position:absolute;top:9px;right:11px;font-family:var(--display);font-size:20px;color:var(--red-soft);}
@@ -160,21 +163,10 @@ td b{color:var(--ink);}
 
 /* timeline */
 .tl{display:flex;flex-direction:column;gap:0;margin-top:4px;}
-.tl-item{display:grid;grid-template-columns:82px 1fr;gap:12px;border-left:2px solid var(--red-line);padding:0 0 12px 14px;position:relative;margin-left:6px;}
+.tl-item{display:grid;grid-template-columns:96px 1fr;gap:12px;border-left:2px solid var(--red-line);padding:0 0 11px 14px;position:relative;margin-left:6px;}
 .tl-item::before{content:"";position:absolute;left:-6px;top:2px;width:10px;height:10px;border-radius:50%;background:var(--red);}
-.tl-item .ph{font-family:var(--display);font-size:15px;color:var(--red);line-height:1;}
-.tl-item .ph small{display:block;font-family:var(--sans);font-weight:600;font-size:7.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:2px;}
-
-/* matriz */
-.matrix{position:relative;height:150px;border-left:1.5px solid var(--ink);border-bottom:1.5px solid var(--ink);margin:22px 0 8px 22px;}
-.matrix .axl{position:absolute;font-size:7.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);}
-.dot{position:absolute;width:15px;height:15px;border-radius:50%;background:var(--red);color:#fff;font-size:7px;font-weight:800;display:flex;align-items:center;justify-content:center;transform:translate(-50%,50%);}
-.dot.o{background:#c9601a;}.dot.g{background:#3f6b3f;}
-
-.proj{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
-.proj .pc{border:1px solid var(--red-line);border-radius:8px;padding:11px;background:var(--red-soft);text-align:center;}
-.proj .pc .m{font-family:var(--display);font-size:26px;color:var(--red);line-height:1;}
-.proj .pc .l{font-size:8.2px;color:var(--ink-soft);margin-top:3px;}
+.tl-item .ph{font-family:var(--sans);font-weight:800;font-size:11px;color:var(--red);line-height:1.1;}
+.tl-item .ph small{display:block;font-weight:600;font-size:7.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:2px;}
 </style>
 </head>
 <body>
@@ -186,20 +178,20 @@ td b{color:var(--ink);}
     <div class="glyphs">#&nbsp;▮&nbsp;✳&nbsp;&lt;</div>
   </div>
   <div class="cover-mid">
-    <div class="eyebrow" style="color:#ffbcbc">Diagnóstico integral + estrategia · SEO · Local · Redes · UX · GEO</div>
-    <h1 style="margin-top:12px">Auditoría 360º<br>&amp; Propuesta<br>Estratégica</h1>
+    <div class="eyebrow" style="color:#ffbcbc">Web · SEO · Redes Sociales · Inteligencia Artificial</div>
+    <h1 style="margin-top:12px">Auditoría<br>360º</h1>
     <div class="subt">Malacitana Gourmet</div>
-    <p class="lead">Análisis profundo de la presencia digital —web, SEO on/off-page, posicionamiento local, ficha de Google, redes sociales, experiencia de usuario y preparación para buscadores generativos (IA)— y una propuesta estratégica 360º para maximizar visibilidad, autoridad y conversión.</p>
+    <p class="lead">Un análisis completo y honesto de vuestra presencia digital —la web, cómo os encuentran en Google, la ficha de Google, las redes sociales y la nueva búsqueda por IA— y una propuesta para alinear vuestra imagen online con la gran empresa que ya sois.</p>
     <a class="urlpill">malacitanagourmet.es</a>
     <div class="meta-cols">
       <div><span>Cliente</span><b>Malacitana Gourmet</b></div>
-      <div><span>Sector</span><b>Alimentación gourmet</b></div>
-      <div><span>Ámbito</span><b>Málaga · Nacional</b></div>
+      <div><span>Empresa</span><b>Malacitana Food Service S.L.</b></div>
+      <div><span>Fecha</span><b>Agosto 2026</b></div>
     </div>
   </div>
   <div class="cover-bot">
     <div>Documento elaborado por <b>La Buhardilla del Marketing</b></div>
-    <div class="r">Agosto 2026<br><b>Documento confidencial</b></div>
+    <div class="r">Propuesta comercial<br><b>Documento confidencial</b></div>
   </div>
 </section>
 
@@ -208,28 +200,26 @@ td b{color:var(--ink);}
   <div class="phead"><div class="sec"><span class="num">00</span><span class="ttl">Índice del documento</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <div class="kicker" style="margin-bottom:4px">Parte I · Auditoría</div>
   <div class="toc">
-    <div class="toc-row"><span class="tn">01</span><span class="tt">Resumen ejecutivo &amp; puntuación global</span><span class="td">Score, hallazgos y oportunidad</span><span class="tp">03</span></div>
-    <div class="toc-row"><span class="tn">02</span><span class="tt">Metodología y alcance</span><span class="td">Cómo se ha analizado y con qué criterios</span><span class="tp">04</span></div>
-    <div class="toc-row"><span class="tn">03</span><span class="tt">SEO Técnico</span><span class="td">Indexación · WPO · dominios · CWV</span><span class="tp">05</span></div>
-    <div class="toc-row"><span class="tn">04</span><span class="tt">SEO On-Page</span><span class="td">Titles · metas · encabezados · imágenes</span><span class="tp">06</span></div>
-    <div class="toc-row"><span class="tn">05</span><span class="tt">Estrategia de keywords &amp; arquitectura</span><span class="td">Intención · clústeres · silos</span><span class="tp">07</span></div>
-    <div class="toc-row"><span class="tn">06</span><span class="tt">Schema, contenido &amp; GEO</span><span class="td">Datos estructurados · blog · IA</span><span class="tp">08</span></div>
-    <div class="toc-row"><span class="tn">07</span><span class="tt">SEO Off-Page &amp; autoridad</span><span class="td">Backlinks · PR digital · menciones</span><span class="tp">09</span></div>
-    <div class="toc-row"><span class="tn">08</span><span class="tt">SEO Local &amp; Ficha de Google</span><span class="td">NAP · GBP · reseñas · citations</span><span class="tp">10</span></div>
-    <div class="toc-row"><span class="tn">09</span><span class="tt">Auditoría de Redes Sociales 360º</span><span class="td">Instagram · Facebook · TikTok · YouTube</span><span class="tp">11</span></div>
-    <div class="toc-row"><span class="tn">10</span><span class="tt">Diseño, UX &amp; conversión</span><span class="td">Modelo de negocio · "dónde comprar"</span><span class="tp">12</span></div>
-    <div class="toc-row"><span class="tn">11</span><span class="tt">Benchmark competitivo</span><span class="td">Posicionamiento y oportunidades</span><span class="tp">13</span></div>
-  </div>
-  <div class="kicker" style="margin:9px 0 4px">Parte II · Propuesta 360º</div>
-  <div class="toc">
-    <div class="toc-row"><span class="tn">12</span><span class="tt">Objetivos y estrategia por pilar</span><span class="td">6 pilares del ecosistema 360º</span><span class="tp">14</span></div>
-    <div class="toc-row"><span class="tn">13</span><span class="tt">Roadmap, entregables y prioridades</span><span class="td">Fases 30/60/90 y continuidad</span><span class="tp">15</span></div>
-    <div class="toc-row"><span class="tn">14</span><span class="tt">Proyección de resultados &amp; KPIs</span><span class="td">Escenarios y medición</span><span class="tp">16</span></div>
+    <div class="toc-row"><span class="tn">01</span><span class="tt">Resumen ejecutivo (semáforo de la situación)</span><span class="td">La foto rápida y honesta</span><span class="tp">03</span></div>
+    <div class="toc-row"><span class="tn">02</span><span class="tt">Vuestro negocio y a quién habláis</span><span class="td">Dos públicos: profesional y consumidor</span><span class="tp">04</span></div>
+    <div class="toc-row"><span class="tn">03</span><span class="tt">La web y la experiencia de usuario</span><span class="td">Qué ve y qué siente quien entra</span><span class="tp">05</span></div>
+    <div class="toc-row"><span class="tn">04</span><span class="tt">Cómo os encuentran en Google (parte técnica)</span><span class="td">Explicado en fácil</span><span class="tp">06</span></div>
+    <div class="toc-row"><span class="tn">05</span><span class="tt">Los textos que Google lee</span><span class="td">Títulos, descripciones y palabras clave</span><span class="tp">07</span></div>
+    <div class="toc-row"><span class="tn">06</span><span class="tt">Contenido y nueva estructura de la web</span><span class="td">Recetas, categorías y zona profesional</span><span class="tp">08</span></div>
+    <div class="toc-row"><span class="tn">07</span><span class="tt">Reputación, enlaces y el efecto Jordi Cruz</span><span class="td">Convertir la fama en visibilidad</span><span class="tp">09</span></div>
+    <div class="toc-row"><span class="tn">08</span><span class="tt">Aparecer en la Inteligencia Artificial</span><span class="td">ChatGPT, Perplexity y la IA de Google</span><span class="tp">10</span></div>
+    <div class="toc-row"><span class="tn">09</span><span class="tt">Redes sociales</span><span class="td">Instagram, TikTok, YouTube y Facebook</span><span class="tp">11</span></div>
+    <div class="toc-row"><span class="tn">10</span><span class="tt">La ficha de Google: la joya oculta</span><span class="td">5,0★ con 57 reseñas sin explotar</span><span class="tp">12</span></div>
+    <div class="toc-row"><span class="tn">11</span><span class="tt">La competencia</span><span class="td">Dónde está el hueco para liderar</span><span class="tp">13</span></div>
+    <div class="toc-row"><span class="tn">12</span><span class="tt">Plan de acción priorizado</span><span class="td">Qué hacer y en qué orden</span><span class="tp">14</span></div>
+    <div class="toc-row"><span class="tn">13</span><span class="tt">La propuesta 360º</span><span class="td">Cómo lo abordaríamos juntos</span><span class="tp">15</span></div>
+    <div class="toc-row"><span class="tn">14</span><span class="tt">Qué necesitamos de vosotros</span><span class="td">Para afinar el plan y arrancar</span><span class="tp">16</span></div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">02</span></div>
+  <div class="callout ghost" style="margin-top:12px"><div class="ttl">Nota sobre el alcance</div><p style="margin:0" class="mini">Esta auditoría se ha hecho analizando la web y las fuentes públicas en directo. Algunos datos exactos (velocidad real, visitas, palabras por las que ya aparecéis, enlaces) necesitan acceso a vuestras herramientas —Google Analytics, Search Console y el panel de la web— y se marcan como <b>[requiere acceso]</b>. Con esos accesos, el plan se cierra con números concretos.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">02</span></div>
 </section>
 
 <!-- ===================== 01 RESUMEN ===================== -->
@@ -237,612 +227,467 @@ td b{color:var(--ink);}
   <div class="phead"><div class="sec"><span class="num">01</span><span class="ttl">Resumen ejecutivo</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <div class="scorewrap">
-    <div class="scoredisc"><div class="v">47<small>/100</small></div></div>
-    <div class="scoretext">
-      <b>Salud digital global: 47/100 — Mejorable con alto potencial</b>
-      <p style="margin:5px 0 0">La base técnica (WordPress + Yoast + WooCommerce, HTTPS, sitemap) es correcta pero está infrautilizada. Los mayores frenos son la <b>ausencia de contenido y datos estructurados</b>, las <b>etiquetas SEO genéricas</b>, la <b>debilidad en SEO local</b> (NAP inconsistente y ficha sin optimizar) y la <b>falta de un camino de conversión claro</b>. Son problemas de alto impacto y, en su mayoría, de esfuerzo bajo-medio: el margen de mejora es amplio y alcanzable.</p>
-    </div>
+  <p class="lead">Malacitana Gourmet es una <strong>empresa familiar malagueña (desde 2003)</strong> que fabrica y distribuye <strong>platos gourmet listos para servir</strong> (quinta gama), está en <strong>El Corte Inglés, Hipercor y Costco</strong>, tiene <strong>certificaciones de calidad</strong> y una colaboración firmada por <strong>Jordi Cruz</strong> (chef con 3 estrellas Michelin y jurado de MasterChef). En resumen: una marca con activos de primer nivel.</p>
+
+  <div class="callout"><div class="ttl">El diagnóstico en una frase</div><p style="margin:0">Tenéis una <b>empresa de primera división con una presencia digital de empresa pequeña</b>. La web actual es un escaparate que no comunica vuestro tamaño, no aprovecha a Jordi Cruz, no tiene estrategia para aparecer en Google y deja sin explotar una ficha de Google excelente. No es un problema de "web más bonita": es una oportunidad de <b>reposicionar toda la marca en digital</b>.</p></div>
+
+  <h2 class="block">La situación de un vistazo (semáforo)</h2>
+  <table>
+    <thead><tr><th style="width:34%">Área</th><th style="width:10%">Estado</th><th>Comentario</th></tr></thead>
+    <tbody>
+      <tr><td><b>Imagen y percepción de marca</b></td><td><span class="sem r"></span></td><td>No está a la altura de la empresa ni de las tiendas donde vendéis.</td></tr>
+      <tr><td><b>Parte técnica de la web</b></td><td><span class="sem o"></span></td><td>Base correcta, pero con fallos que frenan velocidad y posicionamiento.</td></tr>
+      <tr><td><b>Textos para Google (SEO)</b></td><td><span class="sem r"></span></td><td>Títulos y descripciones genéricos, sin trabajar.</td></tr>
+      <tr><td><b>Contenido (blog, recetas, B2B)</b></td><td><span class="sem r"></span></td><td>Prácticamente inexistente. Gran oportunidad perdida.</td></tr>
+      <tr><td><b>Aparecer en la IA (ChatGPT, etc.)</b></td><td><span class="sem r"></span></td><td>La web no está preparada para que la IA os cite.</td></tr>
+      <tr><td><b>Redes sociales</b></td><td><span class="sem o"></span></td><td>Buen material visual, pero infrautilizado y descoordinado.</td></tr>
+      <tr><td><b>Ficha de Google</b></td><td><span class="sem og"></span></td><td><b>Punto fuerte oculto:</b> 5,0★ y 57 reseñas, pero sin optimizar.</td></tr>
+      <tr><td><b>Activo Jordi Cruz</b></td><td><span class="sem r"></span></td><td>Una palanca enorme prácticamente sin usar.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="grid3" style="margin-top:6px">
+    <div class="card soft"><div class="lab">Lo mejor</div><p style="margin:4px 0 0">Producto excelente, gran distribución, certificaciones, Jordi Cruz y una <b>reputación de 5★</b> ya ganada.</p></div>
+    <div class="card soft"><div class="lab">Lo urgente</div><p style="margin:4px 0 0">Web que no representa a la empresa, sin SEO ni contenido, y sin zona para clientes profesionales.</p></div>
+    <div class="card soft"><div class="lab">La gran palanca</div><p style="margin:4px 0 0">Activar Jordi Cruz + la ficha de Google + las recetas. Mucho impacto con esfuerzo contenido.</p></div>
   </div>
 
-  <h2 class="block">Puntuación por áreas</h2>
-  <div class="bars">
-    <div class="bar"><span class="bl">SEO Técnico</span><span class="bt"><span class="bf" style="width:56%"></span></span><span class="bv">56</span></div>
-    <div class="bar"><span class="bl">SEO On-Page</span><span class="bt"><span class="bf" style="width:50%"></span></span><span class="bv">50</span></div>
-    <div class="bar"><span class="bl">Contenido &amp; GEO</span><span class="bt"><span class="bf" style="width:32%"></span></span><span class="bv">32</span></div>
-    <div class="bar"><span class="bl">SEO Off-Page</span><span class="bt"><span class="bf" style="width:40%"></span></span><span class="bv">40</span></div>
-    <div class="bar"><span class="bl">SEO Local / GBP</span><span class="bt"><span class="bf" style="width:38%"></span></span><span class="bv">38</span></div>
-    <div class="bar"><span class="bl">Redes Sociales</span><span class="bt"><span class="bf" style="width:52%"></span></span><span class="bv">52</span></div>
-    <div class="bar"><span class="bl">Diseño / UX / Conversión</span><span class="bt"><span class="bf" style="width:55%"></span></span><span class="bv">55</span></div>
-  </div>
-
-  <div class="grid2" style="margin-top:12px">
-    <div>
-      <h2 class="block">Fortalezas a capitalizar</h2>
-      <ul>
-        <li><b>Autoridad de marca (E-E-A-T):</b> colaboración con el chef <b>Jordi Cruz</b> y certificaciones <b>IFS Global Markets</b> e <b>ISO 9001:2015</b>.</li>
-        <li><b>Prueba social premium:</b> distribución en <b>El Corte Inglés, Hipercor y Costco</b> + aparición en <em>Andalucía Directo</em>.</li>
-        <li><b>Descripciones de producto únicas</b> con voz de marca y <b>alt text descriptivo</b>.</li>
-        <li>Base técnica correcta: HTTPS, sitemap Yoast, robots.txt bien configurado.</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="block">Hallazgos críticos</h2>
-      <ul>
-        <li><span class="badge b-crit">Crítico</span> Sin <b>datos estructurados</b> (Product, LocalBusiness, Organization, FAQ, Breadcrumb).</li>
-        <li><span class="badge b-crit">Crítico</span> <b>NAP inconsistente</b> entre web, directorios y registros.</li>
-        <li><span class="badge b-crit">Crítico</span> <b>Titles y metas genéricos</b>, sin keywords ni geolocalización.</li>
-        <li><span class="badge b-alto">Alto</span> <b>Cero contenido editorial</b> (sin blog) → nula captación informacional y GEO.</li>
-        <li><span class="badge b-alto">Alto</span> <b>Sin camino de conversión</b>: no hay precios, carrito ni "dónde comprar".</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="callout"><div class="ttl">La oportunidad en una frase</div><p style="margin:0">Malacitana Gourmet tiene <b>marca sólida, producto diferencial y activos de autoridad excepcionales</b>, pero su web funciona como un <b>catálogo escaparate infrautilizado</b>. Convertirla en un ecosistema digital 360º (SEO + contenido + local + redes + conversión) es una palanca de crecimiento de alto retorno y bajo riesgo.</p></div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">03</span></div>
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">03</span></div>
 </section>
 
-<!-- ===================== 02 METODOLOGÍA ===================== -->
+<!-- ===================== 02 NEGOCIO ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">02</span><span class="ttl">Metodología y alcance</span></div>
+  <div class="phead"><div class="sec"><span class="num">02</span><span class="ttl">Vuestro negocio y a quién habláis</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <p class="lead">La auditoría combina análisis técnico del sitio, revisión de contenido y experiencia, e investigación de la presencia externa (local, enlaces y redes). El diagnóstico se ha realizado de forma <strong>estricta</strong>, priorizando cada hallazgo por impacto en visibilidad, autoridad y conversión.</p>
+  <p class="lead">La clave estratégica de todo el proyecto: vuestra web tiene que hablar a <strong>dos públicos muy distintos</strong> que hoy no están diferenciados. Atender bien a los dos es la mayor oportunidad.</p>
 
   <div class="grid2">
-    <div>
-      <h2 class="block">Qué se ha analizado</h2>
-      <ul>
-        <li><b>SEO técnico:</b> indexación, robots.txt, sitemap, estructura de dominios, redirecciones, HTTPS, datos estructurados y rendimiento (WPO/CWV).</li>
-        <li><b>SEO on-page:</b> etiquetas, encabezados, contenido, imágenes, enlazado interno y arquitectura.</li>
-        <li><b>Contenido &amp; GEO:</b> cobertura temática, intención de búsqueda y preparación para IA generativa.</li>
-        <li><b>SEO off-page:</b> señales de autoridad, menciones y oportunidades de enlaces.</li>
-        <li><b>SEO local:</b> coherencia NAP, ficha de Google, reseñas y citaciones.</li>
-        <li><b>Redes sociales:</b> presencia, comunidad, contenido y coherencia de marca en IG, FB, TikTok y YouTube.</li>
-        <li><b>Diseño/UX:</b> usabilidad, confianza y camino de conversión.</li>
-      </ul>
+    <div class="card"><div class="lab">Público 1 · Profesional (B2B)</div>
+      <p style="margin:5px 0 0"><b>Jefes de compras de tiendas, distribuidores y hostelería (HORECA).</b> Es el corazón del negocio.</p>
+      <p style="margin:4px 0 0">Necesitan: catálogo con formatos, certificaciones, ficha de empresa sólida, contacto comercial claro y un dosier descargable.</p>
     </div>
-    <div>
-      <h2 class="block">Marco de evaluación</h2>
-      <p>Cada área se puntúa sobre 100 y cada hallazgo se clasifica por severidad y prioridad:</p>
-      <ul>
-        <li><span class="badge b-crit">Crítico</span> Impacto directo y urgente en visibilidad o confianza.</li>
-        <li><span class="badge b-alto">Alto</span> Gran oportunidad de mejora a corto plazo.</li>
-        <li><span class="badge b-med">Medio</span> Mejora relevante, plazo medio.</li>
-        <li><span class="badge b-bajo">Bajo</span> Optimización fina / mantenimiento.</li>
-      </ul>
-      <h3 class="sub">Principios rectores</h3>
-      <ul>
-        <li><b>Intención de búsqueda</b> y entidades semánticas primero.</li>
-        <li><b>E-E-A-T</b> (Experiencia, Expertise, Autoridad, Confianza) como hilo conductor.</li>
-        <li><b>GEO integrado</b>: optimizar también para Google AI Overviews, ChatGPT y Perplexity.</li>
-        <li><b>Accionable y medible</b>: cada recomendación con criterio de éxito.</li>
-      </ul>
+    <div class="card"><div class="lab">Público 2 · Consumidor (B2C)</div>
+      <p style="margin:5px 0 0"><b>La persona que ve el producto en el lineal</b> de El Corte Inglés o Costco.</p>
+      <p style="margin:4px 0 0">Necesita: inspiración (recetas, "cómo prepararlo"), la historia de la marca, dónde comprar y el gancho de Jordi Cruz.</p>
     </div>
   </div>
+  <p style="margin-top:8px">Hoy la web <b>no atiende bien a ninguno de los dos</b>: ni ofrece la zona profesional que espera un comprador, ni la inspiración que busca el consumidor. Ahí está el mayor margen de mejora.</p>
 
-  <div class="callout ghost"><div class="ttl">Nota de transparencia</div><p style="margin:0" class="mini">El análisis se ha realizado con información pública del sitio y de fuentes externas. Las <b>Core Web Vitals</b> y los datos de tráfico/keywords requieren acceso a <b>Google Search Console, Analytics y PageSpeed Insights</b> para su medición exacta; se señalan como "a medir" y se aportan hipótesis basadas en el stack observado. Con dichos accesos, la propuesta se afina con datos reales de rendimiento y demanda.</p></div>
+  <h2 class="block">Vuestros activos diferenciales (hoy infrautilizados)</h2>
+  <div class="grid4">
+    <div class="card redcard"><div class="lab" style="color:#ffd9d9">Embajador</div><div class="big" style="font-size:22px">Jordi Cruz</div><div class="cap">3★ Michelin · MasterChef · ~2M seguidores</div></div>
+    <div class="card"><div class="lab">Distribución</div><div class="big" style="font-size:19px">ECI · Hipercor · Costco</div><div class="cap">prueba social potentísima</div></div>
+    <div class="card"><div class="lab">Calidad</div><div class="big" style="font-size:22px">IFS · ISO 9001</div><div class="cap">certificaciones (Bureau Veritas)</div></div>
+    <div class="card"><div class="lab">Empresa</div><div class="big" style="font-size:22px">Fábrica propia</div><div class="cap">placas solares · sostenibilidad</div></div>
+  </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">04</span></div>
+  <div class="callout ghost"><div class="ttl">¿Qué es "quinta gama"?</div><p style="margin:0" class="mini">Son <b>platos ya elaborados de alta calidad, listos para calentar y servir</b> (refrigerados o congelados). Es un mercado en pleno auge, sobre todo con el uso de la freidora de aire (air fryer) —algo que vuestras fichas ya mencionan y que da mucho juego para contenido.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">04</span></div>
 </section>
 
-<!-- ===================== 03 TÉCNICO ===================== -->
+<!-- ===================== 03 WEB / UX ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">03</span><span class="ttl">SEO Técnico</span></div>
+  <div class="phead"><div class="sec"><span class="num">03</span><span class="ttl">La web y la experiencia de usuario</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <p class="lead">Sitio sobre <strong>WordPress + WooCommerce + Yoast SEO</strong>. Base sólida y estándar del sector, usada como catálogo estático que desaprovecha gran parte de sus capacidades SEO.</p>
+  <table>
+    <thead><tr><th style="width:24%">Elemento</th><th style="width:10%"></th><th>Qué encontramos</th></tr></thead>
+    <tbody>
+      <tr><td><b>Estructura</b></td><td><span class="sem r"></span></td><td>Solo 4 secciones (Inicio, Productos, Conócenos, Contacto). Demasiado plana para el tamaño de la empresa.</td></tr>
+      <tr><td><b>Productos</b></td><td><span class="sem r"></span></td><td>Todos en una sola página, sin categorías (pescados, pollo, tex-mex, postres, Jordi Cruz…). Difícil de navegar.</td></tr>
+      <tr><td><b>Zona profesional / "dónde comprar"</b></td><td><span class="sem r"></span></td><td>No existe. Es justo lo más importante para vuestro modelo de negocio.</td></tr>
+      <tr><td><b>Catálogo PDF</b></td><td><span class="sem o"></span></td><td>Está alojado en una web externa (Heyzine), no en la vuestra: ese contenido no os suma en Google.</td></tr>
+      <tr><td><b>Fichas de producto</b></td><td><span class="sem o"></span></td><td>Bien planteadas (conservación, preparación), pero el contenido se carga <b>dos veces</b> por un fallo de la plantilla.</td></tr>
+      <tr><td><b>Vídeo de cabecera</b></td><td><span class="sem o"></span></td><td>Se reproduce solo y pesa mucho → ralentiza la carga, sobre todo en móvil.</td></tr>
+      <tr><td><b>Accesibilidad (zoom)</b></td><td><span class="sem r"></span></td><td>La web <b>no deja ampliar con los dedos</b> en el móvil. Barrera para muchas personas.</td></tr>
+      <tr><td><b>Prueba social</b></td><td><span class="sem r"></span></td><td>No se muestran los logos de "disponible en El Corte Inglés / Hipercor / Costco", que son vuestra mejor carta.</td></tr>
+      <tr><td><b>Datos de contacto</b></td><td><span class="sem g"></span></td><td><b>Verificados como reales</b> (Calle los Sueños 2, Churriana; tel. 952 00 00 02). El teléfono, pese a su aspecto, es el correcto.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain"><div class="ttl">En palabras sencillas</div><p>La web se ve bien pero funciona como un folleto. Le falta <b>orden</b> (categorías), le falta la <b>zona para profesionales</b> y le falta <b>presumir</b> de dónde estáis (los grandes supermercados) y de vuestras 5 estrellas. Y va más lenta de lo debido por el vídeo pesado y por un fallo que carga las fichas dos veces.</p></div>
+
+  <div class="callout"><div class="ttl">Conclusión de la web</div><p style="margin:0">El problema no es estético, es <b>funcional y estratégico</b>: la web no está diseñada para vender marca ni para captar clientes profesionales. La recomendación es una <b>web nueva</b> pensada para vuestros dos públicos.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">05</span></div>
+</section>
+
+<!-- ===================== 04 TÉCNICO ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">04</span><span class="ttl">Cómo os encuentran en Google (técnico, en fácil)</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
   <table>
-    <thead><tr><th style="width:25%">Elemento</th><th style="width:16%">Estado</th><th>Observación &amp; recomendación</th></tr></thead>
+    <thead><tr><th style="width:30%">Punto</th><th style="width:10%"></th><th>Explicación</th></tr></thead>
     <tbody>
-      <tr><td><b>HTTPS / SSL</b></td><td class="tstat"><span class="check">✔ Correcto</span></td><td>Protocolo seguro activo. Verificar ausencia de recursos mixtos (mixed content).</td></tr>
-      <tr><td><b>robots.txt</b></td><td class="tstat"><span class="check">✔ Correcto</span></td><td>Bloquea /wp-admin/ y logs de WooCommerce, permite admin-ajax y declara el sitemap.</td></tr>
-      <tr><td><b>Sitemap XML</b></td><td class="tstat"><span class="check">✔ Correcto</span></td><td><span class="mini">sitemap_index.xml</span> de Yoast (páginas, productos, categorías). Enviar y vigilar en Search Console.</td></tr>
-      <tr><td><b>Dominio .com → .es</b></td><td class="tstat"><span class="cross">✘ Redirección 302</span></td><td><b>malacitanagourmet.com</b> redirige con <b>302 (temporal)</b> a <b>www.malacitanagourmet.es</b>. Debe ser <b>301 permanente</b> para consolidar autoridad.</td></tr>
-      <tr><td><b>Consistencia www</b></td><td class="tstat"><span class="warn">▲ Revisar</span></td><td>El sitio canónico es sin <span class="mini">www</span> pero el .com apunta a <span class="mini">www</span>. Definir una única versión canónica.</td></tr>
-      <tr><td><b>Datos estructurados</b></td><td class="tstat"><span class="cross">✘ Ausentes</span></td><td>Sin JSON-LD (Organization, LocalBusiness, Product, Breadcrumb). Oportunidad perdida de rich results.</td></tr>
-      <tr><td><b>Migas de pan</b></td><td class="tstat"><span class="cross">✘ Ausentes</span></td><td>Sin breadcrumbs ni BreadcrumbList. Afecta a navegación y a los enlaces del resultado en Google.</td></tr>
-      <tr><td><b>Core Web Vitals</b></td><td class="tstat"><span class="warn">▲ A medir</span></td><td>Mucha imagen de producto en alta resolución → riesgo de LCP alto. Requiere test de campo (PSI/CrUX).</td></tr>
-      <tr><td><b>Imágenes</b></td><td class="tstat"><span class="warn">▲ Mejorable</span></td><td>Migrar a <b>WebP/AVIF</b>, comprimir, definir <span class="mini">width/height</span> y lazy-load para evitar CLS.</td></tr>
-      <tr><td><b>Multiidioma / hreflang</b></td><td class="tstat"><span class="cross">✘ No</span></td><td>Solo español. Con distribución en grandes superficies y turismo, valorar versión EN para exportación.</td></tr>
+      <tr><td><b>Web segura (candado)</b></td><td><span class="sem g"></span></td><td>Correcto, la web es segura (HTTPS).</td></tr>
+      <tr><td><b>Cambio de dirección .com → .es</b></td><td><span class="sem o"></span></td><td>El cambio está hecho, pero <b>quedan páginas antiguas del .com</b> aún en Google (incluida una versión en inglés). Hay que redirigirlas todas para no perder posicionamiento.</td></tr>
+      <tr><td><b>Etiquetas para Google y la IA (Schema)</b></td><td><span class="sem r"></span></td><td><b>No hay ninguna.</b> Son etiquetas invisibles que ayudan a Google a mostrar estrellas, datos de empresa o preguntas en los resultados. Sin ellas, se pierde visibilidad.</td></tr>
+      <tr><td><b>Velocidad y experiencia (Google la puntúa)</b></td><td><span class="sem o"></span></td><td>[requiere medición] Hay señales de riesgo claras: vídeo pesado, imágenes sin optimizar y las fichas cargadas dos veces.</td></tr>
+      <tr><td><b>Imágenes</b></td><td><span class="sem o"></span></td><td>Parte están optimizadas, pero conviven con originales pesados. Falta consistencia.</td></tr>
+      <tr><td><b>Migas de pan (navegación)</b></td><td><span class="sem r"></span></td><td>No hay ese rastro de "Inicio › Productos › Ficha" que ayuda a usuarios y a Google.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="plain"><div class="ttl">En palabras sencillas</div><p>Google necesita entender bien vuestra web y que cargue rápido. Hoy le faltan las "etiquetas" que le explican quiénes sois y qué vendéis, la web va lenta por el vídeo y las imágenes, y hay páginas antiguas del dominio viejo dando vueltas. Todo esto tiene solución y es de las cosas que <b>más rápido mejoran los resultados</b>.</p></div>
+
+  <h2 class="block">Lo primero que haríamos (parte técnica)</h2>
+  <ol>
+    <li><b>Cerrar del todo el cambio de dominio</b> (.com y su versión en inglés) para no perder nada de lo ganado.</li>
+    <li><b>Poner las etiquetas para Google y la IA</b> (empresa, negocio local, producto, preguntas frecuentes).</li>
+    <li><b>Acelerar la web</b>: optimizar imágenes y vídeo, y corregir el fallo que carga las fichas dos veces.</li>
+    <li><b>Permitir el zoom</b> en el móvil y añadir las migas de navegación.</li>
+    <li><b>Conectar las herramientas de medición</b> (Google Analytics y Search Console) para trabajar con datos reales.</li>
+  </ol>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">06</span></div>
+</section>
+
+<!-- ===================== 05 ON-PAGE ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">05</span><span class="ttl">Los textos que Google lee</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
+
+  <p class="lead">Cada página tiene un <strong>título</strong> y una <strong>descripción</strong> que son lo primero que ve Google y lo que aparece en los resultados de búsqueda. Hoy están sin trabajar: son genéricos y no incluyen las palabras por las que la gente busca.</p>
+
+  <table>
+    <thead><tr><th>Página</th><th>Título actual</th><th>Problema</th></tr></thead>
+    <tbody>
+      <tr><td><b>Inicio</b></td><td><span class="mini">"Inicio - Malacitana Gourmet"</span></td><td>"Inicio" no aporta nada. Sin palabras clave.</td></tr>
+      <tr><td><b>Productos</b></td><td><span class="mini">"Productos - Malacitana Gourmet"</span></td><td>Desaprovecha términos como "gourmet", "precocinados", "quinta gama".</td></tr>
+      <tr><td><b>Conócenos</b></td><td><span class="mini">"Quienes Somos - Malacitana Gourmet"</span></td><td>Aceptable, pero mejorable.</td></tr>
+      <tr><td><b>Ficha de producto</b></td><td><span class="mini">"Tortillita de Bacalao - Malacitana Gourmet"</span></td><td>Le falta gancho: formato, "gourmet", "comprar"…</td></tr>
     </tbody>
   </table>
 
   <div class="grid2">
     <div>
-      <h2 class="block">Core Web Vitals — palancas</h2>
+      <h2 class="block">Otros detalles</h2>
       <ul>
-        <li><b>LCP:</b> comprimir/precargar el hero, servir WebP/AVIF, CDN.</li>
-        <li><b>CLS:</b> reservar dimensiones de imagen y <span class="mini">font-display</span>.</li>
-        <li><b>INP:</b> reducir JS de plugins y diferir scripts no críticos.</li>
-        <li>Caché de página + lazy-load nativo en el catálogo.</li>
+        <li>El titular de la Home, <b>"Excelencia Gourmet"</b>, es bonito pero no ayuda a posicionar. Debería incluir qué sois y para quién.</li>
+        <li>Las <b>descripciones</b> de muchas páginas no están escritas a mano (se generan solas o faltan).</li>
+        <li>Los textos alternativos de las <b>imágenes</b> existen, pero se repiten mucho ("…de malacitana gourmet"). Mejor describir el plato o su uso.</li>
+        <li>Apenas hay <b>enlaces internos</b> entre productos y secciones.</li>
+        <li><span class="check">✔</span> Las direcciones de las páginas (URLs) están <b>limpias y bien hechas</b>. Uno de los aciertos.</li>
       </ul>
     </div>
     <div>
-      <h2 class="block">Prioridades técnicas</h2>
-      <div class="finding"><div class="fh"><span class="ft">Implementar JSON-LD</span><span class="badge b-crit">Crítico</span></div><div class="fx">Organization + LocalBusiness globales; Product por ficha; Breadcrumb global.</div></div>
-      <div class="finding"><div class="fh"><span class="ft">301 y canonicalización</span><span class="badge b-alto">Alto</span></div><div class="fx">Convertir el 302 del .com en 301 y unificar www/no-www.</div></div>
-      <div class="finding"><div class="fh"><span class="ft">WPO / imágenes</span><span class="badge b-med">Medio</span></div><div class="fx">WebP + caché + CDN. Objetivo: CWV en verde en móvil.</div></div>
+      <h2 class="block">Ejemplos de cómo quedarían</h2>
+      <div class="callout ghost" style="margin-top:6px"><div class="ttl">Productos</div><p style="margin:0" class="mini">"Productos Gourmet Artesanos · Precocinados Premium de Málaga — Malacitana Gourmet"</p></div>
+      <div class="callout ghost"><div class="ttl">Ficha</div><p style="margin:0" class="mini">"Tortillitas de Bacalao Artesanas · Listas para Air Fryer — Malacitana Gourmet"</p></div>
+      <p class="mini" style="margin-top:6px">La recomendación es reescribir <b>todos</b> los títulos y descripciones pensando en cómo busca la gente, y ordenar los productos por categorías con enlaces entre ellos.</p>
     </div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">05</span></div>
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">07</span></div>
 </section>
 
-<!-- ===================== 04 ON-PAGE ===================== -->
+<!-- ===================== 06 CONTENIDO / ARQUITECTURA ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">04</span><span class="ttl">SEO On-Page</span></div>
+  <div class="phead"><div class="sec"><span class="num">06</span><span class="ttl">Contenido y nueva estructura de la web</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <p class="lead">El on-page tiene aciertos (descripciones únicas y buen alt text) pero está lastrado por <strong>etiquetas genéricas sin intención de búsqueda</strong> y por la ausencia de enlazado interno y optimización semántica.</p>
+  <p class="lead">Hoy la web <strong>no tiene nada de contenido</strong>: ni blog, ni recetas, ni guías. Para una marca de alimentación es una gran oportunidad perdida, porque la gente busca constantemente <strong>recetas e ideas de "cómo preparar"</strong>. Ese contenido es el motor que trae visitas nuevas cada mes.</p>
 
-  <h2 class="block">Auditoría de etiquetas — páginas principales</h2>
-  <table>
-    <thead><tr><th>Página</th><th>Title actual</th><th>Diagnóstico</th><th>Propuesta optimizada</th></tr></thead>
-    <tbody>
-      <tr><td><b>Inicio</b></td><td><span class="mini">"Inicio - Malacitana Gourmet"</span></td><td><span class="cross">Genérico</span>. H1 "Excelencia Gourmet" vago.</td><td><span class="mini">Malacitana Gourmet · Productos artesanos gourmet de Málaga</span></td></tr>
-      <tr><td><b>Productos</b></td><td><span class="mini">"Productos - Malacitana Gourmet"</span></td><td><span class="cross">Genérico</span>. Desaprovecha una URL comercial.</td><td><span class="mini">Productos Gourmet Artesanos | Precocinados Premium — Malacitana</span></td></tr>
-      <tr><td><b>Quiénes somos</b></td><td><span class="mini">"Quienes Somos - Malacitana Gourmet"</span></td><td><span class="warn">Mejorable</span>. E-E-A-T no aprovechado.</td><td><span class="mini">Sobre Malacitana Gourmet · Tradición malagueña desde 2003</span></td></tr>
-      <tr><td><b>Contacto</b></td><td><span class="mini">"Contacto - Malacitana Gourmet"</span></td><td><span class="warn">Mejorable</span>. Añadir señales locales.</td><td><span class="mini">Contacto Malacitana Gourmet · Distribución en Málaga</span></td></tr>
-      <tr><td><b>Ficha producto</b></td><td><span class="mini">"Gambas Rebozadas - Malacitana Gourmet"</span></td><td><span class="warn">Plano</span>. Sin modificadores ni long-tail.</td><td><span class="mini">Gambas Rebozadas a la Cerveza Victoria · Artesanas — Malacitana</span></td></tr>
-    </tbody>
-  </table>
+  <h2 class="block">Estructura recomendada para la nueva web</h2>
+  <div class="tree">Inicio
+├── Productos
+│     ├── Pescados y mariscos  (tortillitas, gambas, ventresca…)
+│     ├── Aves y carnes  (kebab, escalopes, burritos, chilli…)
+│     ├── Tex-Mex
+│     ├── Postres y dulces  (tartas, quesillo…)
+│     └── <b>Colección Jordi Cruz</b>            <span class="new">← destacada</span>
+├── <span class="new">Recetas / Inspiración</span>                    <span class="new">← NUEVO (motor de visitas)</span>
+├── <span class="new">Jordi Cruz x Malacitana</span>                  <span class="new">← NUEVO (marca)</span>
+├── <span class="new">Profesionales / B2B</span>                      <span class="new">← NUEVO (retail, hostelería)</span>
+│     ├── Catálogo descargable
+│     ├── Certificaciones y calidad
+│     └── Contacto comercial
+├── <span class="new">Dónde comprar</span>  (El Corte Inglés, Hipercor…) <span class="new">← NUEVO</span>
+├── La empresa  (fábrica, sostenibilidad, equipo)
+└── Contacto</div>
+
+  <div class="grid2" style="margin-top:6px">
+    <div>
+      <h2 class="block">Temas de contenido con más recorrido</h2>
+      <ul>
+        <li><b>Recetas con freidora de aire</b> y "cómo preparar" → muchísima gente lo busca y encaja con vuestro producto.</li>
+        <li><b>Producto andaluz y gastronomía malagueña</b> → refuerza vuestra identidad.</li>
+        <li><b>Jordi Cruz</b> → atrae a quien busca al chef y lo conecta con vuestros productos.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="callout"><div class="ttl">Por qué importa</div><p style="margin:0">Una sección de <b>recetas</b> bien hecha puede convertirse, en 6-9 meses, en <b>vuestra principal fuente de visitas</b> y en la excusa perfecta para que la gente descubra los productos.</p></div>
+    </div>
+  </div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">08</span></div>
+</section>
+
+<!-- ===================== 07 OFF-PAGE / PR ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">07</span><span class="ttl">Reputación, enlaces y el efecto Jordi Cruz</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
+
+  <p class="lead">En Google, que otras webs de confianza hablen de vosotros y os enlacen es un voto de autoridad. Hoy eso está <strong>muy poco trabajado</strong> y, sobre todo, <strong>no se está aprovechando a Jordi Cruz</strong>, que es la mejor noticia que tenéis para generar prensa.</p>
 
   <div class="grid2">
     <div>
-      <h2 class="block">Meta descriptions &amp; encabezados</h2>
+      <h2 class="block">Situación actual</h2>
       <ul>
-        <li>No se detectan <b>meta descriptions</b> optimizadas. Con Yoast, corrección inmediata (&lt;155 car., valor + CTA + keyword).</li>
-        <li>H1 de inicio <b>"Excelencia Gourmet"</b>: emotivo pero <span class="cross">sin keyword</span>.</li>
-        <li>Buena jerarquía en fichas (H1 = producto); aprovechar H2/H3 para entidades y long-tail.</li>
-      </ul>
-      <h2 class="block">Imágenes</h2>
-      <ul>
-        <li><span class="check">✔</span> Alt text descriptivo ("Gambas Rebozadas de Malacitana Gourmet").</li>
-        <li><span class="warn">▲</span> Nombres de archivo, formato/peso a optimizar (WebP).</li>
-        <li><span class="warn">▲</span> Añadir imágenes de contexto (emplatado, uso) para engagement y GEO visual.</li>
+        <li>Muy pocas menciones de otras webs hacia la vuestra (autoridad baja). <span class="mini">[a confirmar con herramienta de enlaces]</span></li>
+        <li>La colaboración con <b>Jordi Cruz apenas ha generado prensa</b> ni enlaces hacia la web.</li>
+        <li>Estar en El Corte Inglés, Hipercor y Costco <b>no se está capitalizando</b> como historia ni como enlaces.</li>
       </ul>
     </div>
     <div>
-      <h2 class="block">Contenido &amp; enlazado</h2>
+      <h2 class="block">Oportunidades</h2>
       <ul>
-        <li><span class="check">✔</span> <b>Descripciones únicas y con voz de marca</b> (evita duplicados).</li>
-        <li><span class="cross">✘</span> <b>Contenido delgado</b>: fichas de 1–2 frases. Ampliar con ingredientes, alérgenos, modo de empleo, maridaje, formato y ocasión.</li>
-        <li><span class="cross">✘</span> <b>Sin enlazado interno</b> entre productos ni hacia "quiénes somos" / "dónde comprar".</li>
-        <li><span class="cross">✘</span> Sin categorías navegables (pescados, pollo, postres, X Jordi Cruz…).</li>
+        <li><b>Nota de prensa "Jordi Cruz x Malacitana"</b> a medios gastronómicos y de Málaga → enlaces de calidad.</li>
+        <li>Fichas en <b>guías gourmet y medios de hostelería</b> (vuestro canal profesional).</li>
+        <li><b>Colaboraciones con creadores</b> (foodies) apuntando a la web, no solo a redes.</li>
+        <li>Aparecer bien en <b>directorios de alimentación</b>.</li>
       </ul>
-      <div class="callout ghost"><div class="ttl">Palanca de mayor retorno</div><p style="margin:0" class="mini">Convertir el "escaparate" en una <b>arquitectura silo</b> (Inicio → Categoría → Producto) con texto SEO en categorías y enlazado interno coherente.</p></div>
     </div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">06</span></div>
+  <div class="callout"><div class="ttl">Idea de mayor impacto</div><p style="margin:0">Convertir vuestra presencia en la gran distribución y la colaboración con Jordi Cruz en <b>una historia que contar</b> ("la marca malagueña con sello Michelin que triunfa en las grandes superficies"). Es autoridad, prensa y refuerzo de marca, todo en uno.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">09</span></div>
 </section>
 
-<!-- ===================== 05 KEYWORDS ===================== -->
+<!-- ===================== 08 GEO / IA ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">05</span><span class="ttl">Estrategia de keywords &amp; arquitectura</span></div>
+  <div class="phead"><div class="sec"><span class="num">08</span><span class="ttl">Aparecer en la Inteligencia Artificial</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <p class="lead">La web no cubre la demanda de búsqueda más allá de su marca. Se propone un <strong>mapa de keywords por intención</strong> y una arquitectura de silos que capture desde la búsqueda informacional hasta la comercial.</p>
+  <p class="lead">Cada vez más gente pregunta a <strong>ChatGPT, Perplexity o a la IA de Google</strong> cosas como "¿qué marcas de precocinados gourmet hay?" o "¿dónde comprar buenas tortillitas de bacalao?". Ser la marca que la IA <strong>recomienda</strong> es el nuevo escaparate. Hoy Malacitana no está preparada para que la citen.</p>
 
-  <h2 class="block">Mapa de keywords por intención (orientativo)</h2>
-  <table>
-    <thead><tr><th>Clúster</th><th>Ejemplos de keyword</th><th>Intención</th><th>Destino</th></tr></thead>
-    <tbody>
-      <tr><td><b>Marca</b></td><td>malacitana gourmet, tortillitas de bacalao malacitana</td><td>Navegacional</td><td>Home / fichas</td></tr>
-      <tr><td><b>Producto (comercial)</b></td><td>gambas rebozadas artesanas, tarta de queso gourmet comprar</td><td>Transaccional</td><td>Categorías / fichas</td></tr>
-      <tr><td><b>Categoría</b></td><td>precocinados gourmet, aperitivos congelados premium</td><td>Comercial</td><td>Páginas de categoría</td></tr>
-      <tr><td><b>Local</b></td><td>productos gourmet Málaga, dónde comprar tortillitas de bacalao</td><td>Local/comercial</td><td>"Dónde comprar" / local</td></tr>
-      <tr><td><b>Informacional (blog)</b></td><td>cómo hacer tortillitas de bacalao, ideas aperitivos andaluces</td><td>Informacional</td><td>Blog / Recetas</td></tr>
-      <tr><td><b>Marca+autoridad</b></td><td>quesillo Jordi Cruz, recetas Jordi Cruz Málaga</td><td>Informacional/GEO</td><td>Contenido de autoridad</td></tr>
-    </tbody>
-  </table>
-  <p class="mini">Volúmenes y dificultad a validar con herramienta de keywords (Semrush/Ahrefs) + Search Console. El objetivo es cubrir el <b>embudo completo</b>, no solo la marca.</p>
-
-  <div class="grid2" style="margin-top:8px">
-    <div>
-      <h2 class="block">Arquitectura propuesta (silos)</h2>
-      <ul>
-        <li><b>Home</b> → propuesta de valor + accesos a categorías y "dónde comprar".</li>
-        <li><b>Categorías</b> (pescados y mariscos, pollo, carnes, postres, <b>X&nbsp;Jordi&nbsp;Cruz</b>) con texto SEO 200–300 palabras.</li>
-        <li><b>Fichas</b> enriquecidas + enlazado a productos relacionados.</li>
-        <li><b>Blog / Recetas</b> como capa informacional que enlaza a categorías.</li>
-        <li><b>Dónde comprar</b> como hub local + retail.</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="block">Canibalización &amp; cobertura</h2>
-      <ul>
-        <li>Riesgo bajo hoy (poca cantidad de contenido), pero al escalar el blog conviene un <b>keyword mapping</b> 1 keyword-objetivo ↔ 1 URL.</li>
-        <li>Vigilar solapamiento marca <b>.es/.com</b> y variantes con/sin <span class="mini">www</span>.</li>
-        <li>Definir <b>página canónica</b> por intención para evitar competir consigo misma.</li>
-      </ul>
-      <div class="callout ghost"><p style="margin:0" class="mini"><b>Prioridad:</b> primero categorías comerciales (conversión rápida), después blog informacional (volumen y GEO a medio plazo).</p></div>
-    </div>
-  </div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">07</span></div>
-</section>
-
-<!-- ===================== 06 SCHEMA + GEO ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">06</span><span class="ttl">Schema, contenido &amp; GEO</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <h2 class="block">Datos estructurados a implementar</h2>
-  <table>
-    <thead><tr><th>Schema</th><th>Dónde</th><th>Beneficio</th></tr></thead>
-    <tbody>
-      <tr><td><b>Organization</b></td><td>Global</td><td>Knowledge Panel, logo en resultados, enlaza redes (sameAs).</td></tr>
-      <tr><td><b>LocalBusiness / FoodEstablishment</b></td><td>Global / Contacto</td><td>NAP verificado, refuerza SEO local y Maps.</td></tr>
-      <tr><td><b>Product</b></td><td>Cada ficha</td><td>Rich snippet con marca, disponibilidad y (si procede) reseñas.</td></tr>
-      <tr><td><b>BreadcrumbList</b></td><td>Global</td><td>Migas en el resultado, mejora CTR.</td></tr>
-      <tr><td><b>FAQPage</b></td><td>Fichas / blog</td><td>Featured snippets y People Also Ask.</td></tr>
-      <tr><td><b>Article / Recipe</b></td><td>Blog</td><td>Recetas con foto → alta visibilidad en Google Imágenes/Discover.</td></tr>
-    </tbody>
-  </table>
+  <div class="plain"><div class="ttl">En palabras sencillas</div><p>Igual que hace años había que "salir en Google", ahora también hay que "salir en la IA". Para eso, la web tiene que estar <b>bien explicada y ordenada</b> para que estos sistemas entiendan quiénes sois, qué vendéis y por qué sois de fiar (Jordi Cruz, certificaciones, presencia en El Corte Inglés…).</p></div>
 
   <div class="grid2">
     <div>
-      <h2 class="block">El gran vacío: contenido</h2>
-      <p><span class="badge b-alto">Alto impacto</span> La web <b>no tiene blog ni contenido informacional</b>: se pierde toda la demanda de la parte alta del embudo.</p>
-      <h3 class="sub">Clústeres propuestos</h3>
+      <h2 class="block">Qué falta hoy</h2>
       <ul>
-        <li><b>Recetas y usos:</b> preparaciones, aperitivos, emplatados.</li>
-        <li><b>Tradición malagueña:</b> historia de los platos, dieta mediterránea.</li>
-        <li><b>Marca de autoridad:</b> proceso artesanal, Jordi Cruz, certificaciones.</li>
-        <li><b>Comercial:</b> "dónde comprar", comparativas, regalos gourmet.</li>
+        <li>Las etiquetas que ayudan a la IA a entender la empresa y sus productos.</li>
+        <li>Contenido en formato <b>pregunta–respuesta</b> y definiciones claras.</li>
+        <li><b>Preguntas frecuentes</b> por producto y de marca.</li>
+        <li>Conectar de forma explícita "Malacitana ↔ Jordi Cruz ↔ El Corte Inglés ↔ gourmet".</li>
       </ul>
     </div>
     <div>
-      <h2 class="block">GEO — IA generativa</h2>
-      <p>Para aparecer en <b>Google AI Overviews, ChatGPT y Perplexity</b> el contenido debe ser citable, estructurado y rico en entidades.</p>
+      <h2 class="block">Qué haríamos</h2>
       <ul>
-        <li><b>Formato pregunta–respuesta</b> y definiciones claras al inicio de sección.</li>
-        <li><b>Entidades explícitas</b> (Jordi Cruz, Málaga, cerveza Victoria, IFS) con datos verificables.</li>
-        <li><b>FAQs con schema</b> en fichas y artículos.</li>
-        <li><b>Menciones externas</b> en fuentes que leen las IA (prensa, foros, wikis).</li>
+        <li>Poner esas etiquetas en toda la web.</li>
+        <li>Crear <b>FAQs</b> y recetas con respuestas directas y "citables".</li>
+        <li>Reforzar en los textos vuestras señales de confianza.</li>
       </ul>
-      <div class="callout ghost"><p style="margin:0" class="mini"><b>Oportunidad GEO única:</b> la asociación con <b>Jordi Cruz</b> es una entidad de altísima autoridad; contenido "Jordi Cruz + Malacitana + producto" tiene enorme potencial de cita por IA.</p></div>
+      <div class="callout ghost"><p style="margin:0" class="mini"><b>Ventaja única:</b> la conexión con <b>Jordi Cruz</b> es oro para la IA. Un contenido que una "Jordi Cruz + Malacitana + producto" tiene muchas papeletas para ser citado.</p></div>
     </div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">08</span></div>
-</section>
-
-<!-- ===================== 07 OFF-PAGE ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">07</span><span class="ttl">SEO Off-Page &amp; autoridad</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <p class="lead">La marca posee <strong>activos de autoridad reales</strong> (retail premium, TV, chef de prestigio) que <strong>no se traducen en enlaces ni señales medibles</strong> hacia el dominio.</p>
-
-  <div class="grid2">
-    <div>
-      <h2 class="block">Situación del perfil de enlaces</h2>
-      <ul>
-        <li>Perfil probablemente <b>débil y poco trabajado</b>; sin estrategia de link building detectable.</li>
-        <li><b>Menciones sin enlazar</b> (prensa, retail, <em>Andalucía Directo</em>) → "link reclamation" pendiente.</li>
-        <li>Duplicidad histórica de dominios/marcas que <b>diluye la autoridad</b>.</li>
-      </ul>
-      <div class="callout ghost"><div class="ttl">Recomendación</div><p style="margin:0" class="mini">Auditar backlinks (Ahrefs/Semrush), reclamar menciones y consolidar autoridad en un único dominio canónico.</p></div>
-    </div>
-    <div>
-      <h2 class="block">Oportunidades de enlaces</h2>
-      <table style="margin-top:2px">
-        <thead><tr><th>Fuente</th><th>Tipo</th><th>Prior.</th></tr></thead>
-        <tbody>
-          <tr><td>Retailers (ECI, Costco)</td><td>Proveedor</td><td><span class="badge b-alto">Alta</span></td></tr>
-          <tr><td>Prensa gastronómica</td><td>PR digital</td><td><span class="badge b-alto">Alta</span></td></tr>
-          <tr><td>Blogs de gastronomía</td><td>Reseña</td><td><span class="badge b-med">Media</span></td></tr>
-          <tr><td>Directorios food</td><td>Citación</td><td><span class="badge b-med">Media</span></td></tr>
-          <tr><td>Jordi Cruz / partners</td><td>Co-marketing</td><td><span class="badge b-alto">Alta</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-
-  <h2 class="block">PR digital recomendado</h2>
-  <div class="grid3">
-    <div class="card"><div class="lab">Contenido enlazable</div><p style="margin:4px 0 0">Notas de prensa: colaboración con Jordi Cruz, nuevos productos, certificaciones.</p></div>
-    <div class="card"><div class="lab">Alcance</div><p style="margin:4px 0 0">Medios gastronómicos, revistas de Málaga y newsletters HORECA.</p></div>
-    <div class="card"><div class="lab">Prescriptores</div><p style="margin:4px 0 0">Foodies y chefs locales para reseñas y menciones enlazadas.</p></div>
-  </div>
-
-  <div class="callout"><div class="ttl">Idea de alto impacto</div><p style="margin:0">Convertir la presencia en <b>El Corte Inglés, Hipercor y Costco</b> en una <b>página "Dónde comprar"</b> enlazable y en argumento de PR ("la marca malagueña que conquistó las grandes superficies"): autoridad + SEO local + conversión en un solo activo.</p></div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">09</span></div>
-</section>
-
-<!-- ===================== 08 LOCAL ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">08</span><span class="ttl">SEO Local &amp; Ficha de Google</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <div class="callout" style="margin-bottom:11px"><div class="ttl">⚠ Hallazgo crítico: NAP inconsistente</div><p style="margin:0">Se detectan <b>direcciones diferentes</b> para el mismo negocio, lo que confunde a Google y erosiona la confianza local.</p></div>
-
-  <table>
-    <thead><tr><th>Dato</th><th>En la web (Contacto)</th><th>En directorios / registros</th><th>Estado</th></tr></thead>
-    <tbody>
-      <tr><td><b>Dirección</b></td><td>Calle los Sueños, 2 · 29004 Málaga</td><td>C/ Atenas 18, P.I. San Luis · 29006 Málaga</td><td class="tstat"><span class="cross">✘ No coincide</span></td></tr>
-      <tr><td><b>Teléfono</b></td><td>952 00 00 02</td><td>952 00 00 02</td><td class="tstat"><span class="check">✔ Coincide</span></td></tr>
-      <tr><td><b>Email</b></td><td>info@malacitanagourmet.com</td><td>Variantes en registros</td><td class="tstat"><span class="warn">▲ Divergente</span></td></tr>
-      <tr><td><b>Razón social</b></td><td>Malacitana Gourmet</td><td>Malacitana Foodservice S.L.</td><td class="tstat"><span class="warn">▲ Aclarar</span></td></tr>
-    </tbody>
-  </table>
-
-  <div class="grid2">
-    <div>
-      <h2 class="block">Ficha de Google (GBP)</h2>
-      <ul>
-        <li><b>Reclamar y verificar</b> la ficha con datos definitivos.</li>
-        <li>Elegir <b>categoría precisa</b> (fabricante de alimentos / tienda gourmet según el punto físico).</li>
-        <li>Completar horarios, atributos, descripción con keywords y <b>fotos reales</b>.</li>
-        <li>Activar <b>publicaciones GBP</b> periódicas (novedades, productos).</li>
-        <li>Añadir <b>productos</b> en la ficha con enlace a la web.</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="block">Reseñas &amp; citaciones</h2>
-      <ul>
-        <li>Estrategia de captación de <b>reseñas</b> (QR en packaging, email post-venta, retail).</li>
-        <li><b>Responder todas</b> con tono de marca. Objetivo: <b>&gt;25 reseñas 4,5★+</b> en 6 meses.</li>
-        <li>Limpiar NAP en <span class="tag">Google</span><span class="tag">Bing Places</span><span class="tag">Apple Maps</span><span class="tag">Páginas Amarillas</span><span class="tag">directorios food</span> con formato idéntico + Schema.</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="callout ghost"><div class="ttl">Nota sobre el modelo de negocio</div><p style="margin:0">Al ser marca de <b>fabricación y distribución</b> (venta vía retail, no tienda a pie de calle), el SEO local debe reforzar <b>entidad y confianza</b> (Knowledge Panel, ficha, NAP consistente) más que captar tráfico peatonal. La coherencia de datos es, aun así, decisiva para el E-E-A-T.</p></div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">10</span></div>
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">10</span></div>
 </section>
 
 <!-- ===================== 09 REDES ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">09</span><span class="ttl">Auditoría de Redes Sociales 360º</span></div>
+  <div class="phead"><div class="sec"><span class="num">09</span><span class="ttl">Redes sociales</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
   <div class="grid4">
-    <div class="card redcard"><div class="lab" style="color:#ffd9d9">Instagram</div><div class="big">2.626</div><div class="cap">seguidores · canal principal</div></div>
-    <div class="card"><div class="lab">Facebook</div><div class="big">297</div><div class="cap">"me gusta" · muy débil</div></div>
-    <div class="card"><div class="lab">TikTok</div><div class="big">Activo</div><div class="cap">infrautilizado</div></div>
-    <div class="card"><div class="lab">YouTube</div><div class="big">Activo</div><div class="cap">baja frecuencia</div></div>
+    <div class="card redcard"><div class="lab" style="color:#ffd9d9">Instagram</div><div class="big">2.626</div><div class="cap">seguidores · 162 posts · buen material</div></div>
+    <div class="card"><div class="lab">TikTok</div><div class="big">Activo</div><div class="cap">poco engagement</div></div>
+    <div class="card"><div class="lab">YouTube</div><div class="big">Existe</div><div class="cap">infrautilizado</div></div>
+    <div class="card"><div class="lab">Facebook</div><div class="big">Activo</div><div class="cap">baja interacción</div></div>
   </div>
 
   <div class="grid2" style="margin-top:11px">
     <div>
-      <h2 class="block">Diagnóstico por canal</h2>
-      <div class="finding"><div class="fh"><span class="ft">Instagram · @malacitanagourmet</span><span class="badge b-ok">Base sólida</span></div><div class="fx">Comunidad decente y coherencia visual ("Cuando la tradición se alza"). <b>Falta:</b> constancia, Reels de receta/proceso, Jordi Cruz visible y enlace a "dónde comprar".</div></div>
-      <div class="finding"><div class="fh"><span class="ft">Facebook</span><span class="badge b-crit">Débil</span></div><div class="fx">Solo 297 seguidores. Sincronizar con IG y usarlo para público 45+ y prueba social.</div></div>
-      <div class="finding"><div class="fh"><span class="ft">TikTok</span><span class="badge b-alto">Oportunidad</span></div><div class="fx">Ideal para food: proceso artesanal, ASMR de cocina, recetas rápidas → alcance orgánico alto y barato.</div></div>
-      <div class="finding"><div class="fh"><span class="ft">YouTube</span><span class="badge b-med">Latente</span></div><div class="fx">Vídeos de marca, recetas largas y la pieza de <em>Andalucía Directo</em>. YouTube = 2º buscador.</div></div>
+      <h2 class="block">Diagnóstico</h2>
+      <ul>
+        <li><span class="check">✔</span> Hay <b>fotografía y vídeo de calidad</b> (lo más caro de conseguir): buena base.</li>
+        <li>La estrategia está <b>desconectada de la web</b> y <b>desaprovecha a Jordi Cruz</b> (2M de seguidores deberían traccionar mucho más).</li>
+        <li><b>Poca interacción</b> para la calidad del contenido → falta constancia, formato y quizá algo de publicidad.</li>
+        <li>No se separa el mensaje para consumidor del mensaje para profesionales.</li>
+      </ul>
     </div>
     <div>
-      <h2 class="block">Recomendaciones 360º</h2>
+      <h2 class="block">Recomendaciones</h2>
       <ul>
-        <li><b>Ecosistema conectado:</b> web ↔ IG ↔ TikTok ↔ ficha de Google (sameAs en schema).</li>
-        <li><b>Pilares:</b> (1) Producto/apetito, (2) Proceso artesanal, (3) Recetas/usos, (4) Tradición malagueña, (5) Autoridad (Jordi Cruz, retail, certificados).</li>
-        <li><b>Frecuencia:</b> IG 4–5/sem (mix Reels), TikTok 3/sem, FB replicado, YouTube 1–2/mes.</li>
-        <li><b>UGC &amp; social proof:</b> repost de clientes y de las grandes superficies.</li>
-        <li><b>Social commerce:</b> IG/FB Shopping y enlace a puntos de venta.</li>
-        <li><b>Coherencia:</b> unificar bio, logo, paleta y tono en todos los canales.</li>
+        <li><b>Contenido por temas:</b> producto, recetas/usos, "detrás de la fábrica", Jordi Cruz y "míranos en el lineal de…".</li>
+        <li><b>Explotar a Jordi Cruz</b>: reels conjuntos y que amplifique desde su perfil.</li>
+        <li><b>LinkedIn</b> para el canal profesional (compradores, distribuidores, ferias).</li>
+        <li><b>Conectar redes ↔ web:</b> llevar tráfico a las recetas y a "dónde comprar".</li>
+        <li><b>Medir</b> resultados y probar algo de <b>publicidad</b> para acelerar la comunidad.</li>
       </ul>
-      <div class="callout ghost"><p style="margin:0" class="mini"><b>Sinergia SEO ↔ Social:</b> el contenido social (recetas, proceso) alimenta el blog y viceversa; amplifica alcance y genera menciones y enlaces naturales.</p></div>
     </div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">11</span></div>
+  <div class="plain"><div class="ttl">En palabras sencillas</div><p>Tenéis buen contenido pero suelto. Falta un <b>plan</b>, más <b>constancia</b> y, sobre todo, <b>exprimir a Jordi Cruz</b> y conectar las redes con la web para que no se queden solo en "me gusta".</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">11</span></div>
 </section>
 
-<!-- ===================== 10 UX ===================== -->
+<!-- ===================== 10 FICHA GOOGLE ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">10</span><span class="ttl">Diseño, UX &amp; conversión</span></div>
+  <div class="phead"><div class="sec"><span class="num">10</span><span class="ttl">La ficha de Google: la joya oculta</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <p class="lead">El diseño es <strong>limpio y apetecible</strong>, con buena fotografía. El problema no es estético sino <strong>funcional y de conversión</strong>: el usuario no sabe qué hacer tras desear el producto.</p>
-
-  <div class="grid2">
-    <div>
-      <h2 class="block">Lo que funciona</h2>
-      <ul>
-        <li><span class="check">✔</span> Estética cuidada, coherente con posicionamiento premium.</li>
-        <li><span class="check">✔</span> Buena fotografía de producto.</li>
-        <li><span class="check">✔</span> Navegación simple (Inicio, Productos, Conócenos, Contacto).</li>
-        <li><span class="check">✔</span> Catálogo PDF descargable (útil B2B).</li>
-        <li><span class="check">✔</span> Formulario de contacto operativo.</li>
-      </ul>
-    </div>
-    <div>
-      <h2 class="block">Fricciones de conversión</h2>
-      <ul>
-        <li><span class="cross">✘</span> <b>Sin precios ni carrito:</b> WooCommerce como catálogo → el usuario no sabe si puede comprar.</li>
-        <li><span class="cross">✘</span> <b>No hay "Dónde comprar"</b>: falta destacar ECI, Hipercor y Costco (localizador).</li>
-        <li><span class="cross">✘</span> <b>CTA ausente o difuso</b> en fichas.</li>
-        <li><span class="cross">✘</span> Sin ruta B2B clara (distribuidores, HORECA).</li>
-        <li><span class="warn">▲</span> Sin mapa en contacto ni datos de empresa en el footer.</li>
-      </ul>
-    </div>
+  <div class="gem" style="margin-bottom:11px">
+    <div class="stars">5,0★<small>57 reseñas</small></div>
+    <div><b style="font-size:11px;color:var(--ink)">Uno de los mejores hallazgos de la auditoría.</b>
+      <p style="margin:3px 0 0">Tenéis una ficha de Google <b>verificada, activa y con una reputación envidiable</b>… pero sin optimizar. Está funcionando "sola" gracias a la calidad de la empresa, no gracias a una gestión. Con trabajo, puede ser un canal de captación de clientes profesionales y un refuerzo de marca potentísimo.</p></div>
   </div>
 
-  <h2 class="block">Recomendaciones UX &amp; CRO</h2>
-  <div class="grid3">
-    <div class="card soft"><div class="lab">Decisión de negocio</div><p style="margin:4px 0 0"><b>Definir el modelo:</b> ¿venta online, catálogo B2B o híbrido? Toda la UX depende de esto.</p></div>
-    <div class="card soft"><div class="lab">Página clave</div><p style="margin:4px 0 0"><b>"Dónde comprar"</b> con logos de retailers, localizador y enlaces.</p></div>
-    <div class="card soft"><div class="lab">Ficha de producto</div><p style="margin:4px 0 0"><b>CTA claro</b> ("Encuéntralo en…", "Solicitar como distribuidor") + ficha ampliada.</p></div>
-  </div>
-  <div class="grid2" style="margin-top:6px">
-    <div><h2 class="block">Accesibilidad &amp; móvil</h2><ul><li>Contraste, tamaños de toque y navegación móvil (mobile-first).</li><li>Datos de empresa completos en footer (razón social, CIF, dirección).</li></ul></div>
-    <div><h2 class="block">Señales de confianza</h2><ul><li>Sellos IFS/ISO y logos de retailers en portada.</li><li>Testimonios, prensa (<em>Andalucía Directo</em>), "ellos confían en nosotros".</li></ul></div>
-  </div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">12</span></div>
-</section>
-
-<!-- ===================== 11 BENCHMARK ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">11</span><span class="ttl">Benchmark competitivo</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <p class="lead">Malacitana compite en dos frentes: <strong>marcas gourmet/artesanas online</strong> (visibilidad y contenido) y <strong>fabricantes-distribuidores de precocinados</strong> (B2B/retail). En ambos, la diferenciación de marca es fuerte, pero la ejecución digital va por detrás de lo que el producto merece.</p>
-
-  <h2 class="block">Dónde se juega la partida</h2>
   <table>
-    <thead><tr><th style="width:26%">Palanca competitiva</th><th style="width:20%">Malacitana hoy</th><th>Estándar del sector / oportunidad</th></tr></thead>
+    <thead><tr><th>Dato</th><th>Ahora</th><th></th></tr></thead>
     <tbody>
-      <tr><td><b>Contenido/recetas</b></td><td><span class="cross">Inexistente</span></td><td>Las marcas líderes captan tráfico con recetas y usos → oportunidad clara de diferenciación.</td></tr>
-      <tr><td><b>Datos estructurados</b></td><td><span class="cross">Ausentes</span></td><td>Product/Recipe/FAQ son ya estándar en e-commerce gourmet.</td></tr>
-      <tr><td><b>Prueba social / autoridad</b></td><td><span class="check">Superior</span></td><td>Jordi Cruz + IFS/ISO + retail premium = ventaja difícil de igualar.</td></tr>
-      <tr><td><b>Ficha de Google / local</b></td><td><span class="warn">Débil</span></td><td>Coherencia NAP y reseñas marcan diferencia en visibilidad local.</td></tr>
-      <tr><td><b>Camino de compra</b></td><td><span class="cross">Confuso</span></td><td>Competidores resuelven con tienda online o "dónde comprar" claro.</td></tr>
-      <tr><td><b>Redes / vídeo</b></td><td><span class="warn">Parcial</span></td><td>TikTok/Reels de proceso son el formato ganador en food.</td></tr>
+      <tr><td><b>Nombre</b></td><td>Malacitana Foodservice S.L</td><td><span class="sem o"></span> Aparece por la razón social, no por la marca.</td></tr>
+      <tr><td><b>Categoría</b></td><td>Mayorista</td><td><span class="sem o"></span> Genérica; hay opciones más estratégicas.</td></tr>
+      <tr><td><b>Dirección y teléfono</b></td><td>Calle los Sueños 2, Churriana · 952 00 00 02</td><td><span class="sem g"></span> Correctos y coherentes con la web.</td></tr>
+      <tr><td><b>Valoración</b></td><td><b>5,0★ · 57 reseñas</b></td><td><span class="sem g"></span> Excelente. Activo de máximo valor.</td></tr>
+      <tr><td><b>Descripción / Productos</b></td><td>Sin optimizar / sin listar</td><td><span class="sem r"></span> Sin explotar.</td></tr>
+      <tr><td><b>Publicaciones y fotos</b></td><td>Sin actividad</td><td><span class="sem r"></span> Ficha "dormida" en este aspecto.</td></tr>
     </tbody>
   </table>
 
   <div class="grid2">
     <div>
-      <h2 class="block">Ventajas competitivas propias</h2>
+      <h2 class="block">Las reseñas son oro para marketing</h2>
+      <p>Las 57 reseñas citan por su nombre los productos que enamoran (<b>tortillitas de bacalao, gambas rebozadas, donut de pollo, tarta de queso y de zanahoria, escalopes</b>) y elogian al equipo (mencionan a Pilar y Juan Miguel). Es <b>prueba social auténtica</b> lista para usar en web y redes.</p>
+    </div>
+    <div>
+      <h2 class="block">Qué haríamos con la ficha</h2>
       <ul>
-        <li><b>Marca con relato</b> (tradición malagueña, artesanía) y respaldo de chef estrella.</li>
-        <li><b>Validación de grandes superficies</b> que pocos competidores tienen.</li>
-        <li><b>Producto fotogénico</b> y con historia → ideal para contenido y GEO.</li>
+        <li>Conectar <b>marca ↔ razón social</b> en el nombre y afinar categorías.</li>
+        <li>Redactar la <b>descripción</b> y subir <b>productos y fotos</b> (fábrica, equipo, certificaciones).</li>
+        <li><b>Publicaciones</b> periódicas y <b>preguntas frecuentes</b> sembradas.</li>
+        <li>Sistema para <b>pedir reseñas</b> y <b>responderlas todas</b>.</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="callout ghost"><p style="margin:0" class="mini"><b>Ojo al enfoque:</b> al ser fabricante/mayorista (no tienda a pie de calle), el objetivo aquí no es atraer paseantes, sino <b>captar clientes profesionales</b> que buscan proveedor en Málaga/Andalucía y <b>reforzar la confianza de marca</b>.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">12</span></div>
+</section>
+
+<!-- ===================== 11 COMPETENCIA ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">11</span><span class="ttl">La competencia</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
+
+  <p class="lead">En el mundo del precocinado gourmet competís tanto con otras marcas de fabricante como con la marca blanca de calidad de las propias cadenas. Vuestra ventaja es difícil de copiar: <strong>origen andaluz + artesanía + certificaciones + Jordi Cruz + estar ya en la gran distribución</strong>.</p>
+
+  <div class="grid2">
+    <div>
+      <h2 class="block">Dónde está el hueco</h2>
+      <p>Casi ninguna web de la competencia explota bien el ángulo <b>"recetas + freidora de aire + chef estrella"</b>. Ahí hay una <b>oportunidad real de liderar en contenido</b> y quedaros con esas búsquedas.</p>
+      <div class="callout"><div class="ttl">Vuestra ventaja</div><p style="margin:0">Mejor producto y mejores credenciales que muchos que hoy os ganan en digital solo porque trabajan el SEO y el contenido. Eso es exactamente lo que vamos a darle la vuelta.</p></div>
     </div>
     <div>
       <h2 class="block">Riesgos si no se actúa</h2>
       <ul>
-        <li>Competidores con peor producto pero mejor SEO/contenido <b>captan la demanda</b>.</li>
-        <li>La autoridad de marca <b>no se convierte</b> en tráfico ni en enlaces.</li>
-        <li>La incoherencia de datos <b>frena la visibilidad local</b> y la confianza.</li>
+        <li>Competidores con peor producto pero mejor web <b>captan a vuestros clientes</b>.</li>
+        <li>La fama de Jordi Cruz y de la gran distribución <b>no se convierte</b> en visitas ni ventas.</li>
+        <li>Se pierde la ventana para <b>ser la referencia</b> en recetas de quinta gama.</li>
       </ul>
-      <div class="callout ghost"><p style="margin:0" class="mini"><b>Benchmark a validar</b> con herramientas (Semrush/Ahrefs) una vez definidos los 3–5 competidores directos prioritarios.</p></div>
+      <div class="callout ghost"><p style="margin:0" class="mini">Para la propuesta final cerraremos un <b>comparativa de 3-4 competidores concretos</b> que también estén en El Corte Inglés/Hipercor, con su web, SEO y redes.</p></div>
     </div>
   </div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">13</span></div>
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">13</span></div>
 </section>
 
-<!-- ===================== 12 PROPUESTA: PILARES ===================== -->
+<!-- ===================== 12 PLAN DE ACCIÓN ===================== -->
 <section class="page">
-  <div class="phead"><div class="sec"><span class="num">12</span><span class="ttl">Propuesta 360º · Objetivos y pilares</span></div>
+  <div class="phead"><div class="sec"><span class="num">12</span><span class="ttl">Plan de acción priorizado</span></div>
     <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
 
-  <div class="callout"><div class="ttl">Objetivo general</div><p style="margin:0">Transformar la web de <b>catálogo escaparate</b> a <b>motor de visibilidad, autoridad y captación</b>, construyendo un ecosistema digital coherente que convierta los activos de marca (Jordi Cruz, retail, certificaciones) en tráfico, leads y ventas.</p></div>
+  <p class="lead">Ordenado por prioridad, cruzando <strong>impacto</strong> (lo que aporta) y <strong>esfuerzo</strong> (lo que cuesta). Empezamos por lo que da más resultado con menos esfuerzo.</p>
 
-  <h2 class="block">Objetivos SMART (12 meses)</h2>
-  <div class="grid3">
-    <div class="card soft"><div class="lab">Visibilidad</div><p style="margin:4px 0 0"><b>×3–5 tráfico orgánico</b> y presencia en Top 10 para keywords comerciales y de marca.</p></div>
-    <div class="card soft"><div class="lab">Local</div><p style="margin:4px 0 0"><b>NAP 100% coherente</b>, ficha optimizada y <b>&gt;25 reseñas 4,5★+</b>.</p></div>
-    <div class="card soft"><div class="lab">Negocio</div><p style="margin:4px 0 0"><b>+40% leads</b> B2B / puntos de venta y comunidad social en crecimiento sostenido.</p></div>
+  <table>
+    <thead><tr><th style="width:5%">#</th><th>Acción</th><th style="width:13%">Impacto</th><th style="width:13%">Esfuerzo</th><th style="width:15%">Cuándo</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td><b>Optimizar la ficha de Google</b> (nombre, categorías, descripción, productos, fotos)</td><td><span class="badge b-crit">Alto</span></td><td><span class="badge b-bajo">Bajo</span></td><td>Ya</td></tr>
+      <tr><td>2</td><td>Sistema para <b>pedir y responder reseñas</b> en Google</td><td><span class="badge b-alto">Medio-alto</span></td><td><span class="badge b-bajo">Bajo</span></td><td>Ya</td></tr>
+      <tr><td>3</td><td>Sección <b>"Dónde comprar"</b> con logos de El Corte Inglés / Hipercor / Costco</td><td><span class="badge b-alto">Medio-alto</span></td><td><span class="badge b-bajo">Bajo</span></td><td>Ya</td></tr>
+      <tr><td>4</td><td>Cerrar el <b>cambio de dominio</b> (.com y versión en inglés)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Ya</td></tr>
+      <tr><td>5</td><td>Conectar <b>analítica</b> (Analytics + Search Console)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-bajo">Bajo</span></td><td>Ya</td></tr>
+      <tr><td>6</td><td><b>Web nueva</b> con estructura para profesional + consumidor + recetas + Jordi Cruz</td><td><span class="badge b-crit">Alto</span></td><td><span class="badge b-crit">Alto</span></td><td>Proyecto</td></tr>
+      <tr><td>7</td><td>Reescribir <b>títulos y descripciones</b> con intención de búsqueda</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Proyecto</td></tr>
+      <tr><td>8</td><td>Poner las <b>etiquetas para Google y la IA</b> (Schema)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Proyecto</td></tr>
+      <tr><td>9</td><td><b>Ordenar productos por categorías</b> + enlaces + migas</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Proyecto</td></tr>
+      <tr><td>10</td><td><b>Acelerar la web</b> (imágenes, vídeo, doble carga de fichas)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Proyecto</td></tr>
+      <tr><td>11</td><td>Landing <b>"Profesionales/B2B"</b> + catálogo descargable propio</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Proyecto</td></tr>
+      <tr><td>12</td><td><b>Recetas y contenido</b> (motor de visitas)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-alto">Alto</span></td><td>Continuo</td></tr>
+      <tr><td>13</td><td><b>Prensa y enlaces</b> (nota Jordi Cruz, medios gastro)</td><td><span class="badge b-alto">Alto</span></td><td><span class="badge b-med">Medio</span></td><td>Continuo</td></tr>
+      <tr><td>14</td><td><b>Plan de redes</b> + LinkedIn B2B + publicidad</td><td><span class="badge b-alto">Medio-alto</span></td><td><span class="badge b-med">Medio</span></td><td>Continuo</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout"><div class="ttl">Quick wins (primeras semanas)</div><p style="margin:0">Acciones <b>1, 2, 3, 5</b> y el arranque de la analítica: mucho impacto con poco esfuerzo. <b>La ficha de Google es el mejor retorno posible</b> — la reputación de 5★ ya está ganada, solo hay que activarla.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">14</span></div>
+</section>
+
+<!-- ===================== 13 PROPUESTA 360 ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">13</span><span class="ttl">La propuesta 360º</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
+
+  <p class="lead">No es "hacer una web más bonita". Es un proyecto de <strong>reposicionamiento digital completo</strong>, en tres bloques que encajan entre sí.</p>
+
+  <div class="pillar"><span class="pn">1</span><h4>Fundación digital (proyecto)</h4>
+    <div>Web nueva orientada a marca + profesional + consumidor, con los cimientos de SEO y velocidad desde el principio, el cambio de dominio cerrado, la analítica conectada y las etiquetas para Google y la IA. <b>Es el entregable tangible que ya queréis: renovar la web.</b></div>
+  </div>
+  <div class="pillar"><span class="pn">2</span><h4>Motor de crecimiento (mensual)</h4>
+    <div>Recetas y contenido que traen visitas, prensa y enlaces apalancando a Jordi Cruz, gestión continua de la <b>ficha de Google y el SEO local</b> (reseñas, publicaciones, directorios) y las <b>redes sociales</b> coordinadas con la web. Aquí está el valor mes a mes y la relación a largo plazo.</div>
+  </div>
+  <div class="pillar"><span class="pn">3</span><h4>Marca y activos (complementario)</h4>
+    <div>Explotación estratégica de <b>Jordi Cruz</b> (campaña de lanzamiento de la colección), refuerzo de la prueba social (presencia en distribución) y materiales para el canal profesional (dosier, ferias).</div>
   </div>
 
-  <h2 class="block">Los 6 pilares del ecosistema 360º</h2>
+  <div class="callout" style="margin-top:6px"><div class="ttl">El argumento, en una frase</div><p style="margin:0">"Tenéis una empresa de primer nivel —gran distribución, certificaciones, un chef Michelin— con una presencia digital de empresa pequeña. El objetivo no es solo una web más bonita: es <b>alinear vuestra imagen digital con vuestra realidad de negocio</b> y convertirla en un canal que os genere marca, notoriedad y contactos profesionales."</p></div>
+
+  <div class="plain"><div class="ttl">Sobre presupuesto</div><p>Este documento es el <b>diagnóstico y la estrategia</b>. El detalle de tiempos y presupuesto se entrega en una propuesta económica aparte, una vez decididas las prioridades y con los accesos que pedimos en la página siguiente.</p></div>
+
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">15</span></div>
+</section>
+
+<!-- ===================== 14 QUÉ NECESITAMOS ===================== -->
+<section class="page">
+  <div class="phead"><div class="sec"><span class="num">14</span><span class="ttl">Qué necesitamos de vosotros</span></div>
+    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
+
+  <p class="lead">Para pasar de este diagnóstico a un plan con números concretos y arrancar, necesitaríamos estos accesos y datos:</p>
+
   <div class="grid2">
-    <div class="pillar"><span class="pn">1</span><h4>SEO Técnico &amp; Web</h4><div>Schema completo, 301/canónicas, WPO y Core Web Vitals en verde, arquitectura de silos.</div><div class="go"><b>Meta:</b> web rápida, rastreable y con rich results.</div></div>
-    <div class="pillar"><span class="pn">2</span><h4>Contenido &amp; GEO</h4><div>Blog + Recetas con schema, fichas enriquecidas, formato citable por IA.</div><div class="go"><b>Meta:</b> captar embudo completo y aparecer en IA generativa.</div></div>
-    <div class="pillar"><span class="pn">3</span><h4>SEO Local &amp; Reputación</h4><div>Ficha de Google, NAP coherente, citaciones y estrategia de reseñas.</div><div class="go"><b>Meta:</b> confianza, entidad y visibilidad en Maps.</div></div>
-    <div class="pillar"><span class="pn">4</span><h4>Autoridad &amp; PR digital</h4><div>Link reclamation, notas de prensa, colaboraciones y co-marketing con Jordi Cruz.</div><div class="go"><b>Meta:</b> autoridad de dominio y menciones de calidad.</div></div>
-    <div class="pillar"><span class="pn">5</span><h4>Redes Sociales &amp; Vídeo</h4><div>Plan editorial 360º, Reels/TikTok de proceso, social commerce y coherencia de marca.</div><div class="go"><b>Meta:</b> comunidad, alcance y tráfico social.</div></div>
-    <div class="pillar"><span class="pn">6</span><h4>Conversión &amp; UX</h4><div>"Dónde comprar", CTAs claros, ruta B2B y señales de confianza.</div><div class="go"><b>Meta:</b> convertir el interés en contacto y venta.</div></div>
-  </div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">14</span></div>
-</section>
-
-<!-- ===================== 13 PROPUESTA: ROADMAP ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">13</span><span class="ttl">Propuesta 360º · Roadmap y entregables</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <div class="tl">
-    <div class="tl-item"><div class="ph">30<small>días · Cimientos</small></div><div>
-      <b>SEO técnico &amp; local.</b> Reescritura de titles + meta descriptions (páginas clave) · unificación de NAP · reclamar y optimizar la ficha de Google · 301 del .com · Schema Organization + LocalBusiness.
-      <div class="mini" style="margin-top:3px"><b>Entregables:</b> etiquetas optimizadas, ficha GBP, guía NAP, JSON-LD base.</div></div></div>
-    <div class="tl-item"><div class="ph">60<small>días · Estructura</small></div><div>
-      <b>Arquitectura &amp; conversión.</b> Categorías con texto SEO · Schema Product + Breadcrumb · página "Dónde comprar" · WPO/imágenes WebP · enlazado interno · fichas enriquecidas.
-      <div class="mini" style="margin-top:3px"><b>Entregables:</b> silos de categoría, hub "dónde comprar", mejora CWV.</div></div></div>
-    <div class="tl-item"><div class="ph">90<small>días · Crecimiento</small></div><div>
-      <b>Contenido, social &amp; autoridad.</b> Lanzar blog (2 art./mes) + sección Recetas con schema · plan de contenidos social 360º · estrategia de reseñas · primeras acciones de PR/link building.
-      <div class="mini" style="margin-top:3px"><b>Entregables:</b> calendario editorial, plan social, kit de PR, reporting.</div></div></div>
-    <div class="tl-item" style="border-left-color:transparent;padding-bottom:0"><div class="ph">+90<small>continuidad</small></div><div>
-      <b>Escala &amp; optimización.</b> Link building continuo · ampliación de clústeres · versión EN (export) · CRO · medición y ajuste mensual por datos.
-      <div class="mini" style="margin-top:3px"><b>Entregables:</b> informes mensuales, nuevos contenidos, iteración por KPIs.</div></div></div>
-  </div>
-
-  <h2 class="block">Matriz Impacto / Esfuerzo</h2>
-  <div class="grid2">
     <div>
-      <div class="matrix">
-        <span class="axl" style="left:-20px;top:-12px;transform:rotate(-90deg);transform-origin:left">IMPACTO +</span>
-        <span class="axl" style="right:0;bottom:-16px">ESFUERZO +</span>
-        <span class="dot" style="left:18%;bottom:78%">1</span>
-        <span class="dot" style="left:26%;bottom:88%">2</span>
-        <span class="dot" style="left:40%;bottom:70%">3</span>
-        <span class="dot o" style="left:62%;bottom:72%">4</span>
-        <span class="dot o" style="left:70%;bottom:82%">5</span>
-        <span class="dot g" style="left:78%;bottom:40%">6</span>
-        <span class="dot" style="left:34%;bottom:44%">7</span>
-      </div>
-      <p class="mini">1 Titles/metas · 2 NAP · 3 Schema · 4 "Dónde comprar" · 5 Blog/GEO · 6 Link building · 7 WPO — <b>prioriza arriba-izquierda</b> (alto impacto, bajo esfuerzo).</p>
-    </div>
-    <div>
-      <h2 class="block" style="margin-top:0">Modelo de colaboración</h2>
+      <h2 class="block">Accesos</h2>
       <ul>
-        <li><b>Fase 1 (setup):</b> cimientos técnicos y locales.</li>
-        <li><b>Fase 2 (retainer):</b> contenido + social + PR con reporting mensual.</li>
-        <li><b>Gobernanza:</b> reunión mensual de resultados y priorización por datos.</li>
+        <li><b>Google Analytics</b> y <b>Search Console</b> → visitas reales y palabras por las que ya aparecéis.</li>
+        <li><b>Perfil de Google Business</b> (Malacitana Foodservice) → optimizar ficha y responder reseñas.</li>
+        <li><b>WordPress</b> (la web) → revisar plugins, plantilla, hosting y estado técnico real.</li>
+        <li>Herramientas de <b>redes sociales</b> (métricas actuales, si hay publicidad).</li>
       </ul>
-      <div class="callout ghost"><p style="margin:0" class="mini">El alcance y la dedicación se ajustan a objetivos y ritmo del cliente. Este documento es diagnóstico + estrategia; la ejecución se detalla en propuesta económica aparte.</p></div>
-    </div>
-  </div>
-
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">15</span></div>
-</section>
-
-<!-- ===================== 14 PROYECCIÓN ===================== -->
-<section class="page">
-  <div class="phead"><div class="sec"><span class="num">14</span><span class="ttl">Proyección de resultados &amp; KPIs</span></div>
-    <div class="logo sm red"><span class="mark">LA BUHARDILLA</span><span class="sub">DEL MARKETING</span></div></div>
-
-  <p class="lead">Estimación orientativa partiendo de una base orgánica hoy muy baja. Los rangos dependen de la ejecución, la inversión en contenido y el acceso a datos (Search Console/Analytics) para afinar objetivos.</p>
-
-  <h2 class="block">Escenario a 12 meses (potencial)</h2>
-  <div class="proj">
-    <div class="pc"><div class="m">×3–5</div><div class="l">tráfico orgánico con estrategia de contenidos y arquitectura</div></div>
-    <div class="pc"><div class="m">Top 3</div><div class="l">pack local para "productos gourmet Málaga"</div></div>
-    <div class="pc"><div class="m">+40%</div><div class="l">leads B2B / puntos de venta cualificados</div></div>
-  </div>
-
-  <div class="grid2" style="margin-top:12px">
-    <div>
-      <h2 class="block">Hitos por trimestre</h2>
-      <table style="margin-top:2px">
-        <thead><tr><th>Trim.</th><th>Hito principal</th></tr></thead>
-        <tbody>
-          <tr><td><b>T1</b></td><td>Cimientos técnicos + ficha de Google + schema base indexado.</td></tr>
-          <tr><td><b>T2</b></td><td>Categorías y "dónde comprar" posicionando; CWV en verde.</td></tr>
-          <tr><td><b>T3</b></td><td>Blog/Recetas generando tráfico informacional y primeras citas GEO.</td></tr>
-          <tr><td><b>T4</b></td><td>Autoridad creciente (enlaces/PR), comunidad social y leads al alza.</td></tr>
-        </tbody>
-      </table>
     </div>
     <div>
-      <h2 class="block">KPIs a monitorizar</h2>
+      <h2 class="block">Decisiones y datos</h2>
       <ul>
-        <li><b>Visibilidad:</b> impresiones/clics orgánicos (GSC), keywords Top 10.</li>
-        <li><b>Local:</b> nº y nota de reseñas, acciones en la ficha, coherencia NAP.</li>
-        <li><b>Técnico:</b> CWV en verde, páginas indexadas, errores de rastreo.</li>
-        <li><b>Contenido/GEO:</b> tráfico de blog, featured snippets, menciones en IA.</li>
-        <li><b>Social:</b> crecimiento, alcance, tráfico social a web.</li>
-        <li><b>Negocio:</b> leads de contacto/distribución, tráfico a "dónde comprar".</li>
+        <li><b>Datos fiscales y de contacto</b> definitivos de empresa y fábrica.</li>
+        <li>Estado del <b>dominio .com</b> y de la versión en inglés (¿se mantiene mercado internacional?).</li>
+        <li><b>Prioridad de objetivos:</b> ¿pesa más captar clientes profesionales o notoriedad de marca? Esto reordena el plan.</li>
+        <li><b>Hitos</b> del calendario (ferias, campañas, lanzamientos con Jordi Cruz).</li>
       </ul>
     </div>
   </div>
 
-  <div class="callout"><div class="ttl">Conclusión</div><p style="margin:0">Malacitana Gourmet parte de una posición envidiable: <b>producto excelente, marca con autoridad real y activos infrautilizados</b>. Con esta hoja de ruta 360º —cimientos técnicos y locales primero, y una máquina de contenido y social después— el proyecto puede pasar de una web escaparate a un <b>canal de captación orgánica y de refuerzo de marca de primer nivel</b>. El margen de mejora es amplio y, sobre todo, alcanzable.</p></div>
+  <div class="callout"><div class="ttl">Conclusión</div><p style="margin:0">Malacitana parte de una posición envidiable: <b>gran producto, marca con autoridad real y activos infrautilizados</b> (Jordi Cruz, gran distribución y una reputación de 5★). El trabajo no es crear valor de cero, es <b>hacer visible el que ya tenéis</b>. El margen de mejora es enorme y, sobre todo, alcanzable.</p></div>
 
-  <div class="pfoot"><span>Auditoría 360º &amp; Propuesta · Malacitana Gourmet</span><span class="pg">16</span></div>
+  <div class="pfoot"><span>Auditoría 360º · Malacitana Gourmet</span><span class="pg">16</span></div>
 </section>
 
 <!-- ===================== CIERRE ===================== -->
@@ -851,10 +696,10 @@ td b{color:var(--ink);}
     <div class="glyphs" style="font-size:22px;margin-bottom:24px">#&nbsp;▮&nbsp;✳&nbsp;&lt;</div>
     <div class="logo on-red" style="align-items:center">
       <span class="mark" style="font-size:26px">LA BUHARDILLA</span>
-      <span class="sub" style="font-size:9px;letter-spacing:.5em">DEL MARKETING</span>
+      <span class="sub" style="font-size:8px;letter-spacing:.42em">DEL MARKETING</span>
     </div>
     <div class="serif-it" style="font-size:26px;margin-top:24px;color:#fff">Hablemos</div>
-    <p style="color:#ffdede;margin-top:12px;font-size:11px;max-width:112mm;margin-left:auto;margin-right:auto">Este documento es diagnóstico y estrategia. Cuando quieras, detallamos el plan de ejecución y lo convertimos en resultados medibles para Malacitana Gourmet.</p>
+    <p style="color:#ffdede;margin-top:12px;font-size:11px;max-width:112mm;margin-left:auto;margin-right:auto">Tenéis la empresa. Tenéis el producto. Tenéis a Jordi Cruz y las 5 estrellas. Nos encantaría ayudaros a que vuestra presencia digital esté por fin a esa altura.</p>
     <div style="margin-top:24px;font-size:9.5px;letter-spacing:.05em;color:#ffbcbc">labuhardilladelmarketing · Agosto 2026</div>
   </div>
 </section>
